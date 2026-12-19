@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "country_db": "INDIA",
+  "createdAt": {
+    "$date": "2026-02-14T17:41:35.697Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-14T17:41:35.697Z"
+  },
+  "__v": 0
+}]

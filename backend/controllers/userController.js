@@ -18,8 +18,8 @@ const createUser = async (req, res) => {
             edit_P,
             view_P,
             uploadFile_P,
-            download_P, userIdText, passwordText } = req.body;
-
+            permissionData,
+            download_P, userIdText, passwordText, } = req.body;
         const emailValidation = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailValidation.test(email)) return res.status(400).json({ message: "Invalid Email, email must contain @" })
 
@@ -32,9 +32,8 @@ const createUser = async (req, res) => {
         if (isExistMobile) return res.status(404).json({ message: "Mobile already exist.Please another number" })
         const isExistEmail = await UserModel.findOne({ email: email })
         if (isExistEmail) return res.status(404).json({ message: "Email already exist.Please another email" })
-
+ 
         const generateUniqueId = await generateUserId(roleName, createdById);
-        console.log("generatedUniqueId yo", generateUniqueId)
         let roleType;
         if (roleName === "ADMIN" || roleName === "MANAGER") {
             roleType = "Admin"
@@ -43,10 +42,9 @@ const createUser = async (req, res) => {
         }
 
         const hashPassword = await bcrypt.hash(passwordText, 10)
-        console.log("hasPas", hashPassword)
 
         const result = await UserModel.create(
-            {
+            { 
                 roleName,
                 name,
                 mobile,
@@ -64,10 +62,11 @@ const createUser = async (req, res) => {
                 download_P,
                 password: hashPassword,
                 roleType: roleType,
-                userID: userIdText
+                userID: userIdText,
+                "master_data_db.productPermissions":permissionData,
             }
         );
-        console.log("User Created Successfully", result);
+        // console.log("User Created Successfully", result);
         await userHistorModel.create({ userHistory: result })
         res.status(201).json({ message: "User Created Successfully", user: result });
     } catch (err) {
@@ -88,7 +87,8 @@ const updateUser = async (req, res) => {
             edit_P,
             view_P,
             uploadFile_P,
-            download_P, userIdText, passwordText } = req.body;
+            permissionData,
+            download_P, userIdText, passwordText, } = req.body;
 
         const emailValidation = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailValidation.test(email)) return res.status(400).json({ message: "Invalid Email, email must contain @" })
@@ -127,6 +127,7 @@ const updateUser = async (req, res) => {
                     password: hashPassword,
                     userID: userIdText,
                     roleType: roleType,
+                    "master_data_db.productPermissions":permissionData,
                 }
             },
             { new: true } // return updated document

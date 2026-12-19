@@ -8,11 +8,11 @@ import { IoHourglassOutline } from "react-icons/io5";
 import { base_url } from "../config/config";
 import { AuthContext } from "../context-api/AuthContext";
 
-const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
+const Remainder = ({ remainder=[], setRemainder, refreshRemainder }) => {
   const { userLoginId } = useContext(AuthContext);
-  console.log("remainder", remainder);
   const navigate = useNavigate();
-  const [remainderDate, setRemainderDate] = useState(null);
+  const [dateFrom, setDateFrom] = useState(null);
+  const [dateTo, setDateTo] = useState(null);
   const [filterRemainder, setFilterRemainder] = useState(remainder);
   const [setter, setSetter] = useState(1);
   let Allcount = 0,
@@ -22,45 +22,52 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
     InstallationCount = 0,
     TrainingCount = 0,
     SupportCount = 0,
-    RecoveryCount = 0;
+    RecoveryCount = 0,
+    AmcCount = 0;
 
   Allcount = remainder.length;
-  DemoCount = remainder.filter((item) => item.stage_db === "Demo").length;
+  DemoCount = remainder.filter((item) => item?.stage_db === "Demo").length;
   FollowUpCount = remainder.filter(
-    (item) => item.stage_db === "FollowUp"
+    (item) => item?.stage_db === "Follow Up",
   ).length;
-  HotCount = remainder.filter((item) => item.stage_db === "Hot").length;
+  HotCount = remainder.filter((item) => item?.stage_db === "Hot").length;
   InstallationCount = remainder.filter(
-    (item) => item.stage_db === "Installation"
+    (item) => item?.stage_db === "Installation/Hosting/Sell",
   ).length;
   TrainingCount = remainder.filter(
-    (item) => item.stage_db === "Training"
+    (item) => item?.stage_db === "Training",
   ).length;
-  SupportCount = remainder.filter((item) => item.stage_db === "Support").length;
+  SupportCount = remainder.filter(
+    (item) => item?.stage_db === "Support",
+  ).length;
   RecoveryCount = remainder.filter(
-    (item) => item.stage_db === "Recovery"
+    (item) => item?.stage_db === "Recovery",
   ).length;
-  console.log("rema", filterRemainder);
+  AmcCount = remainder.filter((item) => item?.stage_db === "Amc").length;
+  // console.log("rema", filterRemainder);
 
   useEffect(() => {
     const fetch = async () => {
+      if (!dateFrom || !dateTo) return;
       try {
         const result = await axios.get(`${base_url}/remainders/status`, {
-          params: { date: remainderDate, userId: userLoginId },
+          params: {
+            dateFrom: dateFrom,
+            dateTo: dateTo,
+            userId: userLoginId?.userId,
+            roleType: userLoginId?.roleType,
+          },
         });
-        console.log("yo", result.data.result);
+        console.log("reminder", result.data.result);
         setFilterRemainder(result.data.result);
         refreshRemainder();
         // distributeRemainders("All");
       } catch (err) {
         console.log("interna error", err);
       }
-      setRemainderDate(null);
     };
-    if (remainderDate !== null) {
-      fetch();
-    }
-  }, [remainderDate]);
+    fetch();
+  }, [dateFrom, dateTo]);
 
   const distributeRemainders = (value, idx) => {
     console.log(value);
@@ -73,7 +80,7 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
       result = remainder.filter((item) => item.stage_db === value);
       setSetter(idx);
     }
-    if (value === "FollowUp") {
+    if (value === "Follow Up") {
       result = remainder.filter((item) => item.stage_db === value);
       setSetter(idx);
     }
@@ -81,7 +88,7 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
       result = remainder.filter((item) => item.stage_db === value);
       setSetter(idx);
     }
-    if (value === "Installation") {
+    if (value === "Installation/Hosting/Sell") {
       result = remainder.filter((item) => item.stage_db === value);
       setSetter(idx);
     }
@@ -97,30 +104,49 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
       result = remainder.filter((item) => item.stage_db === value);
       setSetter(idx);
     }
+    if (value === "Amc") {
+      result = remainder.filter((item) => item.stage_db === value);
+      setSetter(idx);
+    }
     setFilterRemainder(result);
   };
 
-  const redirectToClientPage = (id, db) => {
+  const redirectToClientPage = (id, db, taskId) => {
     const filterId = filterRemainder.filter((item) => item.client_id === id);
     const stg = filterId.map((item) => item.stage_db);
     if (db === "Client") {
-      navigate("/client-page", { state: { id, stg, from: "remainder" } });
+      navigate("/client-page", {
+        state: { id, stg, from: "remainder", taskId: taskId },
+      });
     } else {
-      navigate("/userpage", { state: { id, stg, from: "remainder" } });
+      navigate("/userpage", {
+        state: { id, stg, from: "remainder", taskId: taskId },
+      });
     }
   };
 
   return (
     <div className={styles.main}>
       <div className={styles.header}>
-        <h1>Reminders</h1>
-        <input
-          type="date"
-          value={remainderDate}
-          onChange={(e) => {
-            setRemainderDate(e.target.value);
-          }}
-        />
+        <h3>Reminders</h3>
+        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+          <label htmlFor="">From </label>
+          <input
+            type="date"
+            value={dateFrom}
+            onChange={(e) => {
+              setDateFrom(e.target.value);
+            }}
+          />
+          <label htmlFor="">To </label>
+          <input
+            type="date"
+            value={dateTo}
+            onChange={(e) => {
+              setDateTo(e.target.value);
+            }}
+          />
+        </div>
       </div>
       <div className={styles.content}>
         <div className={styles.btndiv}>
@@ -149,7 +175,7 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
           <button
             style={{ background: setter === 3 ? "hsl(241, 100%, 50%)" : "" }}
             onClick={() => {
-              distributeRemainders("FollowUp", 3);
+              distributeRemainders("Follow Up", 3);
             }}
           >
             Follow Up
@@ -188,7 +214,7 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
           <button
             style={{ background: setter === 6 ? "hsl(241, 100%, 50%)" : "" }}
             onClick={() => {
-              distributeRemainders("Installation", 6);
+              distributeRemainders("Installation/Hosting/Sell", 6);
             }}
           >
             Installation
@@ -223,14 +249,27 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
             <span className={styles.highlight}>{RecoveryCount}</span>
           )}
         </div>
+        <div className={styles.btndiv}>
+          <button
+            style={{ background: setter === 9 ? "hsl(241, 100%, 50%)" : "" }}
+            onClick={() => {
+              distributeRemainders("Amc", 9);
+            }}
+          >
+            Amc
+          </button>
+          {AmcCount > 0 && <span className={styles.highlight}>{AmcCount}</span>}
+        </div>
       </div>
       <div className={styles.remainderdiv}>
         {filterRemainder.length > 0 && (
           <table className={styles.tables}>
             <tr>
               <th id={styles.ths}>Sr No</th>
+              <th id={styles.ths}>Status</th>
               <th id={styles.ths}>Client Id</th>
               <th id={styles.ths}>Client Name</th>
+              <th id={styles.ths}>Product</th>
               <th id={styles.ths}>Stage</th>
               <th id={styles.ths}>Date</th>
               <th id={styles.ths}>Time</th>
@@ -238,23 +277,31 @@ const Remainder = ({ remainder, setRemainder, refreshRemainder }) => {
               <th id={styles.ths} className={styles.align}>
                 Status
               </th>
-              <th>User Id</th>
+              <th id={styles.ths}>User Id</th>
             </tr>
             {filterRemainder.length > 0 &&
               filterRemainder.map((item, idx) => (
                 <tr key={item._id}>
                   <td id={styles.tds}>{idx + 1}</td>
+                  <td id={styles.tds} style={{ fontWeight: "bold" }}>
+                    {item.database_db}
+                  </td>
                   <td id={styles.tds} title="Click to view">
                     <strong
                       className={styles.text}
                       onClick={() => {
-                        redirectToClientPage(item.client_id, item.database_db);
+                        redirectToClientPage(
+                          item.client_id,
+                          item.database_db,
+                          item.taskId_db,
+                        );
                       }}
                     >
                       {item.client_id}
                     </strong>
                   </td>
                   <td id={styles.tds}>{item.client_name_db}</td>
+                  <td id={styles.tds}>{item.product_db}</td>
                   <td id={styles.tds}>{item.stage_db}</td>
                   <td id={styles.tds}>{item.date_db}</td>
                   <td id={styles.tds}>{item.time_db}</td>

@@ -25,5 +25,26 @@ const checkPermissions = (permissionKey) => {
     }
 }
 
+const checkRegionPermission = (action) => async(req,res,next) => {
+    const {userId} = req.user;
+    const {productId, regionPathIds} = req.body;
+
+    const allowed = await hasPermission(userId,productId, regionPathIds,action);
+    if(!allowed){
+        return res.status(403).json({message:"Access Denied"});
+    }
+
+    next();
+}
+
+async function hasPermission(userId, productId, regionPathIds, action) {
+  return await Permission.findOne({
+    userId,
+    productId,
+    [`actions.${action}`]: true,
+    pathIds: { $in: regionPathIds }
+  }); 
+}
+
 
 module.exports = { checkPermissions }

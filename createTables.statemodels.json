@@ -1,0 +1,370 @@
+[{
+  "_id": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "TELANGANA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "ANDHRA PRADESH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "ASSAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b82b101606d0abb8ee25"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "NA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "BIHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "CHHATTISGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "MEGHALAYA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "JHARKHAND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "KARNATAKA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "HIMACHAL PRADESH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "JAMMU AND KASHMIR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991503fff8ae1fefb93c89d"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "LADAKH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "GUJARAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991529cff8ae1fefb940c0b"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "HARYANA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "DELHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "MAHARASHTRA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "KERALA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "MANIPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "MIZORAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "NAGALAND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991574eff8ae1fefb949335"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "PUDUCHERRY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "MADHYA PRADESH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915af5ff8ae1fefb94fe06"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "GOA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "PUNJAB",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "RAJASTHAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "ODISHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "TRIPURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "ARUNACHAL PRADESH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "TAMIL NADU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991602fff8ae1fefb95968a"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "CHANDIGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "UTTAR PRADESH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "UTTARAKHAND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "WEST BENGAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991639aff8ae1fefb95f65e"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "ANDAMAN AND NICOBAR ISLANDS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "SIKKIM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916a27ff8ae1fefb96a7a6"
+  },
+  "countryId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a01"
+  },
+  "stateName_db": "LAKSHADWEEP",
+  "__v": 0
+}]

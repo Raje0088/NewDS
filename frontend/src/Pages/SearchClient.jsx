@@ -16,6 +16,7 @@ import { MdOutlineDownloadDone } from "react-icons/md";
 import { IoHourglassOutline } from "react-icons/io5";
 import MessagePortal from "../UI/MessagePortal.jsx";
 import CustomSelect from "../components/CustomSelect.jsx";
+import { LuCirclePlus } from "react-icons/lu";
 
 const SearchClient = () => {
   const dispatch = useDispatch();
@@ -29,8 +30,7 @@ const SearchClient = () => {
   // console.log("state", location.state);
   const { DumpId, DumpBy, DumpURL } = location.state || {};
   // console.log("yo", selectedDataRedux, filterRawRedux);
-  const { userLoginId, userPermissions } = useContext(AuthContext);
-  console.log("=====", userLoginId, userPermissions);
+  const { userLoginId } = useContext(AuthContext);
   const [searchFrom, setSearchFrom] = useState("");
   const [filterRaw, setFilterRaw] = useState({
     clientType: "",
@@ -47,10 +47,12 @@ const SearchClient = () => {
     followUp: null,
     demo: null,
     installation: null,
+    amc: null,
     product: "",
     defaulter: null,
     recovery: null,
     lost: null,
+    deactivate: null,
     dateFrom: "",
     dateTo: "",
     pincode: "",
@@ -144,17 +146,21 @@ const SearchClient = () => {
   const [isAssignTaskMode, setIsAssignTaskMode] = useState(false);
   const [assignTaskUserId, setAssignTaskUserId] = useState(null);
   const [msg, setMsg] = useState("");
+  const [userProductList, setUserProductList] = useState([]);
+  const [duplicateFilterField, setDuplicateFilterField] = useState({
+    clientName: true,
+    opticalName: true,
+  });
+  const [openDuplicateFieldPopup, setOpenDuplicateFieldPopup] = useState(false);
 
   useEffect(() => {
     if (!state) return;
     if (state.from === "assignTask") {
       setIsAssignTaskMode(true);
-      console.log("beforestate", state);
       setFilterRaw((prev) => ({
         ...prev,
         clientType: state.assignType,
       }));
-      console.log("after state", state.assignType);
       setDisableSetter(state.assignType);
       setAssignTaskUserId(state.userId);
     }
@@ -184,29 +190,64 @@ const SearchClient = () => {
   // console.log("yo", trueSetter);
 
   useEffect(() => {
+    if (!userLoginId) return;
     const fetchPlaces = async () => {
       const result = await axios.get(`${base_url}/pincode/fetch-pincode-rawdb`);
       console.log("place", result.data);
       setGetPresentPlace(result.data);
     };
-    if (userPermissions.roleType === "Executive") {
-      const distFlatArray = userPermissions.masterData.area.flatMap((item, idx) =>
-        item.district.map((dist, j) => dist.districtName)
-      ).sort()
-      console.log("distFlatArray", distFlatArray);
+    if (userLoginId.roleType === "Executive") {
       let obj = {};
-      obj.districtArray = distFlatArray
-      obj.stateArray = userPermissions.masterData.area.map(
-        (item, idx) => item.stateName
-      );
-      obj.excelArray = userPermissions.masterData.excelId;
-      obj.pincodeArray = userPermissions.masterData.pincode;
-      setGetPresentPlace(obj);
-      console.log("getPresentPlace", obj);
+
+      console.log("masterData earch", userLoginId);
+      if (!filterRaw.product) {
+        const stateRegion = userLoginId.masterData?.productPermissions?.flatMap(
+          (item, idx) => item.region.map((stateObj) => stateObj.stateName)
+        );
+        const uniqueState = new Set(stateRegion);
+        obj.stateArray = [...uniqueState];
+
+        const districtRegion =
+          userLoginId.masterData?.productPermissions?.flatMap((item) =>
+            item.region.flatMap((stateObj) =>
+              stateObj.districts.map((dist) => dist.districtName)
+            )
+          );
+        const uniqueDistrict = new Set(districtRegion);
+        obj.districtArray = [...uniqueDistrict];
+        setGetPresentPlace(obj);
+      } else {
+        const prodRegion = userLoginId.masterData?.productPermissions?.filter(
+          (item, idx) => item.productName === filterRaw.product
+        );
+        obj.stateArray = prodRegion[0]?.region.map(
+          (stateObj, i) => stateObj.stateName
+        );
+
+        // const distFlatArray =  prodRegion[0]?.region.flatMap((stateObj,i)=> stateObj.districts.map((dist,j)=>dist.districtName)).sort()
+        const distFlatArray = prodRegion[0]?.region
+          .filter((stateObj, i) => stateObj.stateName === filterRaw.state)
+          .flatMap((stateObj, i) =>
+            stateObj.districts.map((dist) => dist.districtName)
+          )
+          .sort();
+
+        console.log("distFlatArray", distFlatArray);
+        obj.districtArray = distFlatArray;
+
+        obj.excelArray = userLoginId.masterData.excelId;
+        obj.pincodeArray = prodRegion[0]?.region.flatMap((stateObj, i) =>
+          stateObj.districts.map((dist, j) =>
+            dist.pincodes.map((pin, k) => pin.code)
+          )
+        );
+        setGetPresentPlace(obj);
+        console.log("getPresentPlace", obj);
+      }
     } else {
       fetchPlaces();
     }
-  }, []);
+  }, [userLoginId, filterRaw?.product, filterRaw?.state]);
 
   useEffect(() => {
     const fetch = async () => {
@@ -246,12 +287,23 @@ const SearchClient = () => {
     setFilterRaw((prev) => ({
       ...prev,
       clientType: filterRawRedux.clientType,
+      state: filterRawRedux.state,
+      district: filterRawRedux.district,
+      clientId: filterRawRedux.clientId,
+      clientName: filterRawRedux.clientName,
+      mobile: filterRawRedux.mobile,
+      email: filterRawRedux.email,
+      opticalName: filterRawRedux.opticalName,
     }));
 
     // Sync Redux into local state
     if (!selectedDataRedux || !selectedDataRedux.result) return;
 
-    console.log("Redux Selected Data ready:", selectedDataRedux);
+    console.log(
+      "Redux Selected Data ready:",
+      filterRawRedux,
+      selectedDataRedux
+    );
     setFetchedRawData({
       result: selectedDataRedux.result || [],
       totalCount: selectedDataRedux.totalCount || 0,
@@ -275,6 +327,40 @@ const SearchClient = () => {
     );
   }, [filterRawRedux, selectedDataRedux, isAssignTaskMode]);
 
+  //FETCHING USER PRODUCTLIST ASSIGN BY SA
+  useEffect(() => {
+    if (!userLoginId) return;
+    const fetch = async () => {
+      try {
+        let result;
+        let productsList;
+        if (userLoginId?.userId === "SA") {
+          result = await axios.get(
+            `${base_url}/setting/get-superadmin-product`
+          );
+          productsList = result?.data?.result?.map((prod) => ({
+            label: prod.assign_product_name,
+            value: prod.assign_product_name,
+          }));
+        } else {
+          result = await axios.get(
+            `${base_url}/users/search-by-user/${userLoginId?.userId}`
+          );
+          // console.log("User");
+          productsList = result?.data?.result?.assignProduct?.map((item) => ({
+            label: item.label,
+            value: item.label,
+          }));
+        }
+
+        setUserProductList(productsList);
+      } catch (err) {
+        console.log("internal error", err);
+      }
+    };
+    fetch();
+  }, [userLoginId]);
+
   const handleSearchInput = (name, value) => {
     console.log(name, value);
     if (name === "clientType") {
@@ -286,6 +372,13 @@ const SearchClient = () => {
       ...prev,
       [name]: value,
     }));
+
+    if (name === "state" && value === "") {
+      setFilterRaw((prev) => ({
+        ...prev,
+        district: value,
+      }));
+    }
   };
   const handleCheckboxInput = (name, value) => {
     setFilterRaw((prev) => ({
@@ -309,7 +402,6 @@ const SearchClient = () => {
       result: filters,
       totalCount: filters?.length,
     };
-    console.log("I am the culprit bro", remStatus);
     setFetchedRawData(data);
     setSelectedClients([]);
   }, [remStatus]);
@@ -326,7 +418,6 @@ const SearchClient = () => {
         const pin = result.data.result;
         const pincode = pin.map((p) => ({ label: p, value: p }));
         setPincodeOptionList(pincode);
-        console.log("ddddddddddddddd", result.data.result);
       } catch (err) {
         console.log("internal error", err);
       }
@@ -339,14 +430,14 @@ const SearchClient = () => {
   const handleSearchData = async (pageNum = 1) => {
     if (!filterRaw.clientType) return alert("please select user");
     setIsLoading(true);
-    console.log("dskfdkddkddd");
     try {
       let result;
       if (filterRaw.clientType === "ALL") {
         result = await axios.post(`${base_url}/raw-data/filters-alldb`, {
           ...filterRaw,
           page: pageNum,
-          userId: userLoginId,
+          userId: userLoginId?.userId,
+          masterData: userLoginId,
         });
       }
       if (filterRaw.clientType === "RAW") {
@@ -354,16 +445,17 @@ const SearchClient = () => {
         result = await axios.post(`${base_url}/raw-data/filters-rawdata`, {
           ...filterRaw,
           page: pageNum,
-          userId: userLoginId,
+          userId: userLoginId?.userId,
+          masterData: userLoginId,
         });
       }
       if (filterRaw.clientType === "CLIENT") {
         result = await axios.post(`${base_url}/clients/filter-clientdata`, {
           ...filterRaw,
           page: pageNum,
-          userId: userLoginId,
+          userId: userLoginId?.userId,
+          masterData: userLoginId,
         });
-        console.log("client", filterRaw.clientType, result);
       }
       if (filterRaw.clientType === "USER") {
         console.log("user");
@@ -372,7 +464,8 @@ const SearchClient = () => {
           {
             ...filterRaw,
             page: pageNum,
-            userId: userLoginId,
+            userId: userLoginId?.userId,
+            masterData: userLoginId,
           }
         );
       }
@@ -397,14 +490,12 @@ const SearchClient = () => {
           params: {
             ...filterRaw,
             page: pageNum,
-            assignTo: userLoginId,
-            roleType: userPermissions.roleType,
+            assignTo: `${userLoginId?.userId} - ${userLoginId?.userName}`,
+            roleType: userLoginId.roleType,
           },
         });
         setTempRecord(result.data);
       }
-
-      console.log("fetched Raw data", result.data);
 
       setSearchFrom(result.data.db);
       setPage(pageNum);
@@ -432,19 +523,29 @@ const SearchClient = () => {
         })
       );
       dispatch(setField({ key: "clientType", value: filterRaw.clientType }));
+      handleReduxField();
     } catch (err) {
       console.log("internal error", err);
     }
     setIsLoading(false);
   };
 
+  const handleReduxField = () => {
+      dispatch(setField({ key: "clientType", value: filterRaw.clientType }));
+      dispatch(setField({ key: "clientId", value: filterRaw.clientId }));
+      dispatch(setField({ key: "clientName", value: filterRaw.clientName }));
+      dispatch(setField({ key: "opticalName", value: filterRaw.opticalName }));
+      dispatch(setField({ key: "mobile", value: filterRaw.mobile }));
+      dispatch(setField({ key: "email", value: filterRaw.email }));
+      dispatch(setField({ key: "district", value: filterRaw.district }));
+      dispatch(setField({ key: "state", value: filterRaw.state }));
+  };
+
   const handleDuplicateData = async (onClickDuplicateButton = "false") => {
     setIsLoading(true);
     if (onClickDuplicateButton === "true") {
       await handleUndoSkip();
-      console.log("before---------------------");
     }
-    console.log("after---------------------------");
     try {
       let result;
       if (
@@ -461,7 +562,6 @@ const SearchClient = () => {
             params: { ...filterRaw },
           }
         );
-        console.log("duplicatre hai bhia", result.data);
         setSearchDuplicateRecord(result.data);
         setIsMigrate(false);
         setIsSearch(false);
@@ -493,10 +593,13 @@ const SearchClient = () => {
         result = await axios.get(
           `${base_url}/raw-data/duplicate-records-rawdata`,
           {
-            params: { page: 1 },
+            params: {
+              page: 1,
+              opticalName: duplicateFilterField.opticalName,
+              clientName: duplicateFilterField.clientName,
+            },
           }
         );
-        console.log("duplicate------------", result.data);
         setTotalDuplicateRecordCont(result.data.totalDuplicateRecord);
         setDuplicateRecord(result.data);
         setIsMigrate(false);
@@ -506,6 +609,7 @@ const SearchClient = () => {
     } catch (err) {
       console.log("internal error", err);
     }
+    setOpenDuplicateFieldPopup(false);
     setIsLoading(false);
   };
 
@@ -624,6 +728,11 @@ const SearchClient = () => {
           state: { selectedClients, from: "searchClient" },
         });
       }
+      if (excelData.length > 0) {
+        navigate("/client-page", {
+          state: { selectedClients, from: "searchClient" },
+        });
+      }
       console.log("jump to client page");
     } catch (err) {
       console.log("internal error", err);
@@ -665,10 +774,9 @@ const SearchClient = () => {
     }
   };
 
-  const handleDelete = async (clientId, db) => {
-    console.log("client delte", clientId, db);
+  const handleDeactivate = async (clientId, db) => {
     const isConfirmed = window.confirm(
-      "Are you sure you want to delete this record?"
+      "Are you sure you want to deactivate this record?"
     );
     if (!isConfirmed) return;
     try {
@@ -689,12 +797,38 @@ const SearchClient = () => {
       console.log("result", result);
       alert(result.data.message);
       await handleSearchData();
+      setSelectedClients([]);
+    } catch (err) {
+      console.log("internal error", err);
+    }
+  };
+  const handleActivate = async (clientId, db) => {
+    const isConfirmed = window.confirm(
+      "Are you sure you want to Activate this record?"
+    );
+    if (!isConfirmed) return;
+    try {
+      let result;
+      if (db === "Raw") {
+        result = await axios.put(
+          `${base_url}/raw-data/activate-rawdata/${clientId}`
+        );
+      } else if (db === "Client") {
+        result = await axios.put(
+          `${base_url}/clients/activate-client/${clientId}`
+        );
+      } else if (db === "User") {
+        result = await axios.put(
+          `${base_url}/subscribe-user/activate-user/${clientId}`
+        );
+      }
+      alert(result.data.message);
+      await handleSearchData();
     } catch (err) {
       console.log("internal error", err);
     }
   };
   const handleDuplicateDelete = async (clientId, db) => {
-    console.log("client delte", clientId, db);
     const isConfirmed = window.confirm(
       "Are you sure you want to delete this record?"
     );
@@ -706,7 +840,6 @@ const SearchClient = () => {
           `${base_url}/raw-data/deactivate-rawdata/${clientId}`
         );
       }
-      console.log("result", result);
       alert(result.data.message);
       await handleDuplicateData("false");
     } catch (err) {
@@ -735,7 +868,6 @@ const SearchClient = () => {
     }
   };
   const handleSelectAllMergeDelete = (index) => {
-    console.log("index->", index, duplicateRecord?.arr[index]?.length);
     setGroupIndexTracker(index);
     if (selectedClients.length === duplicateRecord?.arr[index]?.length) {
       setSelectedClients([]);
@@ -743,7 +875,6 @@ const SearchClient = () => {
       const clientId = duplicateRecord?.arr[index]?.map(
         (item) => item.client_id
       );
-      console.log("clientIdss", clientId);
       setSelectedClients(clientId);
     }
   };
@@ -767,27 +898,7 @@ const SearchClient = () => {
   };
 
   // console.log("seelect client", selectedClients);
-  const handleSearchDuplicateCancel = () => {
-    setSearchDuplicateRecord([]);
-    setSelectedClients([]);
-  };
-  const handleFetchRawDataClose = () => {
-    setFetchedRawData([]);
-    setTempRecord([]);
-    setTempCount({ raw: 0, client: 0, user: 0 });
-    setSelectedClients([]);
-    dispatch(resetAll());
-  };
-  const handleDuplicateRecordClose = () => {
-    setDuplicateRecord([]);
-    setSelectedClients([]);
-    setDuplicateCheckerThreeDB([]);
-    setSelectNewDataOption([]);
-    setNewData([]);
-    setSelectedEmail([]);
-    setSelectedMobile([]);
-    setSelectedOpticalName([]);
-  };
+
 
   // const handleExcelDownload = async () => {
   //   if (!fetchedRawData.result) {
@@ -849,6 +960,20 @@ const SearchClient = () => {
       document.body.appendChild(link);
       link.click();
       link.remove();
+    } catch (err) {
+      console.log("internal error", err);
+    }
+  };
+
+  const handleViewExcelSheet = async (dumpId) => {
+    console.log("dumpId", dumpId, isLoading);
+    try {
+      const result = await axios.get(
+        `${base_url}/raw-data/excel-data/${dumpId}`
+      );
+
+      console.log("jsonData", result.data);
+      setExcelData(result.data.result);
     } catch (err) {
       console.log("internal error", err);
     }
@@ -1067,12 +1192,10 @@ const SearchClient = () => {
       );
       setSelectNewDataOption(updatedValue);
     }
-    console.log("se", selectNewDataOption);
   };
 
   const handleSelectClient = (e, clientId, grpIdx) => {
     setGroupIndexTracker(grpIdx);
-    console.log("selectedClient", grpIdx);
     const isChecked = e.target.checked;
     if (isChecked) {
       const updatedId = [...selectedClients, clientId];
@@ -1090,7 +1213,7 @@ const SearchClient = () => {
         {
           newData,
           selectNewDataOption,
-          userId: userLoginId,
+          userId: userLoginId?.userId,
         }
       );
       const deleteIds = selectNewDataOption.filter(
@@ -1106,7 +1229,7 @@ const SearchClient = () => {
       const resultRecordTracker = await axios.put(
         `${base_url}/view-excel/recordtracker`,
         {
-          userId: userLoginId,
+          userId: userLoginId?.userId,
           recordTracker: recordTracker,
         }
       );
@@ -1128,7 +1251,6 @@ const SearchClient = () => {
   };
 
   const handleSkipIds = async (grpIndex, group) => {
-    console.log("checker", grpIndex, groupIndexTracker);
     const idsInThisGroup = group
       .filter((item) => selectedClients.includes(item.client_id))
       .map((item) => item.client_id);
@@ -1173,7 +1295,6 @@ const SearchClient = () => {
   const handleUndoSkip = async () => {
     try {
       const result = await axios.get(`${base_url}/raw-data/undo-skip`);
-      console.log("result", result.data.message);
     } catch (err) {
       console.log("internal error", err);
     }
@@ -1197,21 +1318,21 @@ const SearchClient = () => {
 
   //   setSelectedClients([]);
   // };
+
   const handleChangePincodeSelectOption = (selectedOption) => {
     setSelectPincodeOption(selectedOption);
-    console.log("dafsd", selectedOption);
     setFilterRaw((prev) => ({
       ...prev,
       pincode: selectedOption.map((item) => item.value),
     }));
   };
-  console.log("ffdfas", filterRaw.pincode);
+
   const handleAssignTask = async () => {
     try {
       const result = await axios.post(
         `${base_url}/task/task-assign`,
         {
-          assignBy: userLoginId,
+          assignBy: userLoginId?.userId,
           assignTo: assignTaskUserId,
           taskType: filterRaw.clientType,
           selectedClients: selectedClients,
@@ -1239,7 +1360,7 @@ const SearchClient = () => {
           const forceResult = await axios.post(
             `${base_url}/task/task-assign`,
             {
-              assignBy: userLoginId,
+              assignBy: userLoginId?.userId,
               assignTo: assignTaskUserId,
               taskType: filterRaw.clientType,
               selectedClients: selectedClients,
@@ -1272,7 +1393,117 @@ const SearchClient = () => {
     dispatch(resetAll());
   };
 
-  console.log("---------------", selectedClients, msg);
+  const handleRawDataDelete = async () => {
+    const isConfirmed = window.confirm(
+      "Are you sure you want to delete this record?"
+    );
+    if (!isConfirmed) return;
+    try {
+      let result;
+      if (filterRaw.clientType === "RAW") {
+        result = await axios.delete(`${base_url}/raw-data/delete-allrawId`, {
+          data: { selectedClients },
+        });
+      } else if (filterRaw.clientType === "CLIENT") {
+        result = await axios.delete(`${base_url}/clients/delete-allclientIds`, {
+          data: { selectedClients },
+        });
+      }
+
+      alert(result.data.message);
+      await handleSearchData();
+    } catch (err) {
+      console.log("internal error", err);
+    }
+  };
+
+  const handleDupliateFilterField = (e, name) => {
+    const isCheck = e.target.checked;
+    setDuplicateFilterField((p) => ({
+      ...p,
+      [name]: isCheck,
+    }));
+  };
+
+  const handleReset = () => {
+    setFilterRaw((p) => ({
+      ...p,
+      clientType: "",
+      clientId: "",
+      clientName: "",
+      opticalName: "",
+      address: "",
+      mobile: "",
+      email: "",
+      district: "",
+      state: "",
+      country: "",
+      hot: null,
+      followUp: null,
+      demo: null,
+      installation: null,
+      amc: null,
+      product: "",
+      defaulter: null,
+      recovery: null,
+      lost: null,
+      deactivate: null,
+      dateFrom: "",
+      dateTo: "",
+      pincode: "",
+      userId: "",
+    }));
+
+    setFields({
+      clientId: "",
+      clientName: "",
+      opticalName1: "",
+      opticalName2: "",
+      opticalName3: "",
+      address1: "",
+      address2: "",
+      address3: "",
+      mobile1: "",
+      mobile2: "",
+      mobile3: "",
+      email1: "",
+      email2: "",
+      email3: "",
+      district: "",
+      state: "",
+      country: "",
+      pincode: [],
+    });
+    setSelectedClients([]);
+    setDuplicateRecord([])
+    setFetchedRawData([])
+    handleSearchDuplicateCancel()
+    handleFetchRawDataClose()
+    handleDuplicateRecordClose()
+  };
+
+    const handleSearchDuplicateCancel = () => {
+    setSearchDuplicateRecord([]);
+    setSelectedClients([]);
+  };
+  const handleFetchRawDataClose = () => {
+    setFetchedRawData([]);
+    setTempRecord([]);
+    setTempCount({ raw: 0, client: 0, user: 0 });
+    setSelectedClients([]);
+    dispatch(resetAll());
+  };
+  const handleDuplicateRecordClose = () => {
+    setDuplicateRecord([]);
+    setSelectedClients([]);
+    setDuplicateCheckerThreeDB([]);
+    setSelectNewDataOption([]);
+    setNewData([]);
+    setSelectedEmail([]);
+    setSelectedMobile([]);
+    setSelectedOpticalName([]);
+  };
+
   return (
     <div className={styles.main}>
       <div className={styles.content}>
@@ -1308,9 +1539,8 @@ const SearchClient = () => {
             </h4>
           </span>
           <span className={styles.fields}></span>
-          <span className={styles.fields}></span>
           <span className={styles.fields}>
-            <label htmlFor="product">User </label>
+            <label htmlFor="product">Database Type </label>
             <select
               name=""
               id=""
@@ -1329,20 +1559,7 @@ const SearchClient = () => {
               <option value="EXCEL">EXCEL</option>
             </select>
           </span>
-          <span className={styles.fields}>
-            <label htmlFor="product">Client Id </label>
-            <input
-              type="text"
-              value={filterRaw.clientId}
-              className={styles["filterfield-input"]}
-              onChange={(e) => {
-                handleSearchInput("clientId", e.target.value);
-              }}
-              disabled={
-                disableSetter === "EXCEL" || disableSetter === "REMINDER"
-              }
-            />
-          </span>
+
           <span className={styles.fields}>
             <label htmlFor="product">Product </label>
             <select
@@ -1357,10 +1574,11 @@ const SearchClient = () => {
               }}
             >
               <option value="">--select</option>
-              <option value="OPTO CARE">OPTO CARE</option>
-              <option value="BARCODE">BARCODE</option>
-              <option value="WEBSITE">WEBSITE</option>
-              <option value="AAHAR STORE">AAHAR STORE</option>
+              {userProductList.map((item, idx) => (
+                <option value={item.label} key={idx}>
+                  {item.label}
+                </option>
+              ))}
             </select>
           </span>
           <span className={styles.fields}>
@@ -1382,6 +1600,41 @@ const SearchClient = () => {
               onChange={(e) => {
                 handleSearchInput("dateTo", e.target.value);
               }}
+            />
+          </span>
+          <span className={styles.fields}>
+            <label htmlFor="">Country</label>
+            <select
+              name=""
+              id=""
+              disabled={
+                disableSetter === "EXCEL" || disableSetter === "REMINDER"
+              }
+              value={filterRaw.country}
+              onChange={(e) => {
+                handleSearchInput("country", e.target.value);
+              }}
+            >
+              <option value="">--select--</option>
+              {getPresentPlace.countryArray?.map((list) => (
+                <>
+                  <option value={list}>{list}</option>
+                </>
+              ))}
+            </select>
+          </span>
+          <span className={styles.fields}>
+            <label htmlFor="product">Client Id </label>
+            <input
+              type="text"
+              value={filterRaw.clientId}
+              className={styles["filterfield-input"]}
+              onChange={(e) => {
+                handleSearchInput("clientId", e.target.value);
+              }}
+              disabled={
+                disableSetter === "EXCEL" || disableSetter === "REMINDER"
+              }
             />
           </span>
           <span className={styles.fields}>
@@ -1488,27 +1741,32 @@ const SearchClient = () => {
               ))}
             </select>
           </span>
+
           <span className={styles.fields}>
-            <label htmlFor="">Country</label>
-            <select
-              name=""
-              id=""
-              disabled={
-                disableSetter === "EXCEL" || disableSetter === "REMINDER"
-              }
-              value={filterRaw.country}
-              onChange={(e) => {
-                handleSearchInput("country", e.target.value);
-              }}
-            >
-              <option value="">--select--</option>
-              {getPresentPlace.countryArray?.map((list) => (
-                <>
-                  <option value={list}>{list}</option>
-                </>
-              ))}
-            </select>
+            <label htmlFor="pincode">Pincode </label>
+            {isAssignTaskMode ? (
+              <CustomSelect
+                options={pincodeOptionList}
+                value={selectPincodeOption}
+                isMulti={true}
+                onChange={handleChangePincodeSelectOption}
+              />
+            ) : (
+              <input
+                type="text"
+                id="pincode"
+                disabled={
+                  disableSetter === "EXCEL" || disableSetter === "REMINDER"
+                }
+                value={filterRaw.pincode}
+                onChange={(e) => {
+                  handleSearchInput("pincode", e.target.value);
+                }}
+              />
+            )}
           </span>
+        </div>
+        <div className={styles.minorfielddiv}>
           {openSlide && (
             <span className={styles.minorfields}>
               <label htmlFor="hot">Hot</label>
@@ -1562,7 +1820,7 @@ const SearchClient = () => {
           )}
           {openSlide && (
             <span className={styles.minorfields}>
-              <label htmlFor="installation">Installation</label>
+              <label htmlFor="installation">Installation/ Hosting</label>
               <input
                 type="checkbox"
                 id="installation"
@@ -1573,6 +1831,23 @@ const SearchClient = () => {
                 checked={filterRaw.installation === true}
                 onChange={(e) => {
                   handleCheckboxInput("installation", e.target.checked);
+                }}
+              />
+            </span>
+          )}
+          {openSlide && (
+            <span className={styles.minorfields}>
+              <label htmlFor="installation">AMC</label>
+              <input
+                type="checkbox"
+                id="amc"
+                className={styles["checkbox-input"]}
+                disabled={
+                  disableSetter === "EXCEL" || disableSetter === "REMINDER"
+                }
+                checked={filterRaw.amc === true}
+                onChange={(e) => {
+                  handleCheckboxInput("amc", e.target.checked);
                 }}
               />
             </span>
@@ -1629,28 +1904,20 @@ const SearchClient = () => {
             </span>
           )}
           {openSlide && (
-            <span className={styles.fields}>
-              <label htmlFor="pincode">Pincode </label>
-              {isAssignTaskMode ? (
-                <CustomSelect
-                  options={pincodeOptionList}
-                  value={selectPincodeOption}
-                  isMulti={true}
-                  onChange={handleChangePincodeSelectOption}
-                />
-              ) : (
-                <input
-                  type="text"
-                  id="pincode"
-                  disabled={
-                    disableSetter === "EXCEL" || disableSetter === "REMINDER"
-                  }
-                  value={filterRaw.pincode}
-                  onChange={(e) => {
-                    handleSearchInput("pincode", e.target.value);
-                  }}
-                />
-              )}
+            <span className={styles.minorfields}>
+              <label htmlFor="deactivate">Deactivate</label>
+              <input
+                type="checkbox"
+                id="deactivate"
+                className={styles["checkbox-input"]}
+                disabled={
+                  disableSetter === "EXCEL" || disableSetter === "REMINDER"
+                }
+                checked={filterRaw.deactivate === true}
+                onChange={(e) => {
+                  handleCheckboxInput("deactivate", e.target.checked);
+                }}
+              />
             </span>
           )}
         </div>
@@ -1867,7 +2134,7 @@ const SearchClient = () => {
         {!isAssignTaskMode && (
           <button
             onClick={() => {
-              window.location.reload();
+              handleReset();
             }}
           >
             Reset
@@ -1904,11 +2171,62 @@ const SearchClient = () => {
             onClick={() => {
               setIsDuplicate(true);
               setIsSearchDuplicate(true);
-              handleDuplicateData("true");
+              setOpenDuplicateFieldPopup(true);
             }}
           >
             Duplicate Tracker
           </button>
+        )}
+        {openDuplicateFieldPopup && (
+          <div className={styles["duplicate-popup"]}>
+            <div className={styles["duplicate-content"]}>
+              <h3 className={styles.headers}>Duplicate Filters</h3>
+              <div className={styles["duplicate-filters"]}>
+                <label htmlFor="">
+                  <input
+                    type="checkbox"
+                    checked={!!duplicateFilterField.opticalName}
+                    onChange={(e) => {
+                      handleDupliateFilterField(e, "opticalName");
+                    }}
+                  />{" "}
+                  Optical Name
+                </label>
+                <label htmlFor="">
+                  <input
+                    type="checkbox"
+                    checked={!!duplicateFilterField.clientName}
+                    onChange={(e) => {
+                      handleDupliateFilterField(e, "clientName");
+                    }}
+                  />{" "}
+                  Client Name
+                </label>
+                <label htmlFor="">
+                  <input type="checkbox" disabled checked={true} /> Mobile
+                </label>
+                <label htmlFor="">
+                  <input type="checkbox" disabled checked={true} /> Email
+                </label>
+                <label htmlFor="">
+                  <input type="checkbox" disabled checked={true} /> Pincode
+                </label>
+              </div>
+              <h5>
+                Note: Duplicate works on Optical Name, Client Name, Mobile,
+                Email, Pincode{" "}
+              </h5>
+              <div className={styles.closediv}>
+                <button
+                  onClick={() => {
+                    handleDuplicateData("true");
+                  }}
+                >
+                  Go
+                </button>
+              </div>
+            </div>
+          </div>
         )}
         {isAssignTaskMode && selectedClients.length > 0 && (
           <button
@@ -1972,6 +2290,7 @@ const SearchClient = () => {
                       <th>Excel Name</th>
                       <th>Excel Id</th>
                       <th>Total Record</th>
+                      <th>View</th>
                       {/* <th>View</th> */}
                     </tr>
                   </thead>
@@ -2002,7 +2321,16 @@ const SearchClient = () => {
                         <td>{item.excel_title_db}</td>
                         <td>{item.dumpBy_db}</td>
                         <td>{item.total_db}</td>
-                        {/* <td>click</td> */}
+                        <td style={{ textAlign: "center" }}>
+                          <button
+                            onClick={() => {
+                              handleViewExcelSheet(item.dumpBy_db);
+                            }}
+                            className={styles.custombtn}
+                          >
+                            Open
+                          </button>
+                        </td>
                       </tr>,
                     ])}
                   </tbody>
@@ -2212,8 +2540,9 @@ const SearchClient = () => {
                             disabled={
                               !fetchedRawData?.result?.some(
                                 (item, idx) =>
-                                  item.master_data_db.assignTo === userLoginId
-                              ) && userLoginId !== "SA"
+                                  item?.master_data_db?.assignTo ===
+                                  userLoginId?.userId
+                              ) && userLoginId?.userId !== "SA"
                             }
                             checked={
                               selectedClients?.length ===
@@ -2227,12 +2556,12 @@ const SearchClient = () => {
                       </th>
                       <th>Status</th>
                       <th>SrNo</th>
+                      {filterRaw.deactivate && <th>Reason</th>}
+                      <th>Last FollowUp</th>
+                      <th>Next FollowUp</th>
                       <th>Client Id</th>
                       <th>Shop Name</th>
                       <th>Client Name</th>
-                      <th>Email 1</th>
-                      <th>Email 2</th>
-                      <th>Email 3</th>
                       <th>Mobile 1</th>
                       <th>Mobile 2</th>
                       <th>Mobile 3 </th>
@@ -2240,7 +2569,10 @@ const SearchClient = () => {
                       <th>Pincode</th>
                       <th>District</th>
                       <th>State</th>
-                      <th>Delete</th>
+                      <th>Email 1</th>
+                      <th>Email 2</th>
+                      <th>Email 3</th>
+                      <th>Action</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -2249,16 +2581,18 @@ const SearchClient = () => {
                       : excelData || []
                     ).map((item, idx) => [
                       <tr
+                        style={!item.isActive_db ? { color: "gray" } : {}}
                         onClick={() => {
-                          handleCheckboxChange(item.client_id);
+                          !item.isView && userLoginId?.userId !== "SA"
+                            ? ""
+                            : handleCheckboxChange(item.client_id);
                         }}
                       >
                         <td>
                           <input
                             type="checkbox"
                             disabled={
-                              item.master_data_db.assignTo !== userLoginId &&
-                              userLoginId !== "SA"
+                              !item.isView && userLoginId?.userId !== "SA"
                             }
                             className={styles["checkbox-input-table"]}
                             checked={selectedClients.includes(item.client_id)}
@@ -2285,119 +2619,91 @@ const SearchClient = () => {
                           {item.database_status_db}
                         </td>
                         <td>{idx + 1 + (page - 1) * fetchedRawData.limit}</td>
+                        {filterRaw.deactivate && (
+                          <td>
+                            {item?.additional_db?.invalidNumber
+                              ? "Invalid Number"
+                              : item?.additional_db?.shopClose
+                              ? "Shop Close"
+                              : ""}
+                          </td>
+                        )}
+                        <td>{item.date_db}</td>
+                        <td>{item?.expectedDate_db || "NA"}</td>
                         <td>{item.client_id}</td>
+
                         <td>{item.optical_name1_db}</td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.client_name_db}
                         </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
-                          {item.email_1_db}
-                        </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
-                          {item.email_2_db}
-                        </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
-                          {item.email_3_db}
-                        </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.mobile_1_db}
                         </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.mobile_2_db}
                         </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.mobile_3_db}
                         </td>
                         <td>{item.address_1_db}</td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.pincode_db}
                         </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.district_db}
                         </td>
-                        <td
-                          className={
-                            item.master_data_db.assignTo !== userLoginId &&
-                            userLoginId !== "SA"
-                              ? styles.blurs
-                              : ""
-                          }
-                        >
+                        <td className={!item.isView ? styles.blurs : ""}>
                           {item.state_db}
                         </td>
-                        <td>
-                          <AiTwotoneDelete
-                            onClick={() => {
-                              handleDelete(
-                                item.client_id,
-                                item.database_status_db
-                              );
-                            }}
-                          />
+                        <td className={!item.isView ? styles.blurs : ""}>
+                          {item.email_1_db}
                         </td>
+                        <td className={!item.isView ? styles.blurs : ""}>
+                          {item.email_2_db}
+                        </td>
+                        <td className={!item.isView ? styles.blurs : ""}>
+                          {item.email_3_db}
+                        </td>
+                        {item.isActive_db ? (
+                          <td>
+                            <AiTwotoneDelete
+                              style={{
+                                cursor: "pointer",
+                                color: "red",
+                                fontSize: "18px",
+                              }}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                item.isDelete
+                                  ? handleDeactivate(
+                                      item.client_id,
+                                      item.database_status_db
+                                    )
+                                  : alert("Permission not allow");
+                              }}
+                            />
+                          </td>
+                        ) : (
+                          <td>
+                            <LuCirclePlus
+                              style={{
+                                cursor: "pointer",
+                                color: "green",
+                                fontSize: "18px",
+                              }}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                item.isDelete
+                                  ? handleActivate(
+                                      item.client_id,
+                                      item.database_status_db
+                                    )
+                                  : alert("Permission not allow");
+                              }}
+                            />
+                          </td>
+                        )}
                       </tr>,
                     ])}
                   </tbody>
@@ -2421,6 +2727,18 @@ const SearchClient = () => {
                     <span style={{ background: "white" }}></span> Raw{" "}
                   </p>
                 </div>
+                {userLoginId?.roleType === "Superadmin" &&
+                  (filterRaw?.clientType === "RAW" ||
+                    filterRaw?.clientType === "CLIENT") && (
+                    <button
+                      className={styles.custombtn}
+                      onClick={() => {
+                        handleRawDataDelete();
+                      }}
+                    >
+                      Delete
+                    </button>
+                  )}
                 <button
                   className={styles.custombtn}
                   onClick={() => {
@@ -4169,7 +4487,7 @@ const SearchClient = () => {
               <h2 className={styles["heading-text"]}>Excel Record Sheet</h2>
             </div>
             <div className={`${styles["table-subheading"]} ${styles.wrapper}`}>
-              <h4 style={{ color: "red" }}>View Mode Only</h4>
+              {/* <h4 style={{ color: "red" }}>View Mode Only</h4> */}
               <h4>Total Record Found : {excelData?.length}</h4>
               <h4>Record Done : {totalDone}</h4>
               <h4>DumpBy:{DumpBy}</h4>
@@ -4185,7 +4503,7 @@ const SearchClient = () => {
                 </button>
                 <span>
                   {" "}
-                  {page} of {totalPageSize}
+                  {page} of {totalPageSize || 1}
                 </span>
                 <button
                   disabled={page === totalPageSize}
@@ -4344,2345 +4662,7 @@ const SearchClient = () => {
 
       {/* ==================== */}
     </div>
-    // <div className={styles.main}>
-    //   <div className={styles.filters}>
-    //     <div className={styles.headers}>
-    //       <h2
-    //         style={{}}
-    //         onClick={() => {
-    //           setOpenSlide((prev) => !prev);
-    //         }}
-    //       >
-    //         More Filters
-    //       </h2>
-
-    //       <span
-    //         style={{
-    //           padding: "0px 20px",
-    //           display: "flex",
-    //           gap: "15px",
-    //           alignItems: "center",
-    //           justifyContent: "center",
-    //         }}
-    //       >
-    //         <span style={{ display: "flex", flexDirection: "column" }}>
-    //           <label htmlFor="product">User </label>
-    //           <select
-    //             name=""
-    //             id=""
-    //             value={filterRaw.clientType}
-    //             className={styles["filterfield-input"]}
-    //             onChange={(e) => {
-    //               handleSearchInput("clientType", e.target.value);
-    //             }}
-    //           >
-    //             <option value="">--select</option>
-    //             <option value="RAW">RAW</option>
-    //             <option value="CLIENT">CLIENT</option>
-    //             <option value="USER">USER</option>
-    //           </select>
-    //         </span>
-    //         <span style={{ display: "flex", flexDirection: "column" }}>
-    //           <label htmlFor="product">Client Id </label>
-    //           <input
-    //             type="text"
-    //             value={filterRaw.clientId}
-    //             className={styles["filterfield-input"]}
-    //             onChange={(e) => {
-    //               handleSearchInput("clientId", e.target.value);
-    //             }}
-    //           />
-    //         </span>
-    //         <span style={{ display: "flex", flexDirection: "column" }}>
-    //           <label htmlFor="product">Product </label>
-    //           <select
-    //             name=""
-    //             id=""
-    //             value={filterRaw.product}
-    //             className={styles["filterfield-input"]}
-    //             onChange={(e) => {
-    //               handleSearchInput("product", e.target.value);
-    //             }}
-    //           >
-    //             <option value="">--select</option>
-    //             <option value="OPTO CARE">OPTO CARE</option>
-    //             <option value="BARCODE">BARCODE</option>
-    //             <option value="WEBSITE">WEBSITE</option>
-    //             <option value="AAHAR STORE">AAHAR STORE</option>
-    //           </select>
-    //         </span>
-    //         <span style={{ display: "flex", flexDirection: "column" }}>
-    //           <label htmlFor="">From</label>
-    //           <input
-    //             type="date"
-    //             value={filterRaw.dateFrom}
-    //             className={styles["filterfield-input"]}
-    //             onChange={(e) => {
-    //               handleSearchInput("dateFrom", e.target.value);
-    //             }}
-    //           />
-    //         </span>
-    //         <span style={{ display: "flex", flexDirection: "column" }}>
-    //           <label htmlFor="">To</label>
-    //           <input
-    //             type="date"
-    //             value={filterRaw.dateTo}
-    //             className={styles["filterfield-input"]}
-    //             onChange={(e) => {
-    //               handleSearchInput("dateTo", e.target.value);
-    //             }}
-    //           />
-    //         </span>
-    //       </span>
-    //     </div>
-    //     <div className={styles.filterfield}>
-    //       <span>
-    //         <label htmlFor="">Shop Name</label>
-    //         <input
-    //           type="text"
-    //           value={filterRaw.opticalName}
-    //           onChange={(e) => {
-    //             handleSearchInput("opticalName", e.target.value);
-    //           }}
-    //         />
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">Mobile</label>
-    //         <input
-    //           type="text"
-    //           value={filterRaw.mobile}
-    //           onChange={(e) => {
-    //             handleSearchInput("mobile", e.target.value);
-    //           }}
-    //         />
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">Client Name</label>
-    //         <input
-    //           type="text"
-    //           value={filterRaw.clientName}
-    //           onChange={(e) => {
-    //             handleSearchInput("clientName", e.target.value);
-    //           }}
-    //         />
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">Place</label>
-    //         <input
-    //           type="text"
-    //           value={filterRaw.address}
-    //           onChange={(e) => {
-    //             handleSearchInput("address", e.target.value);
-    //           }}
-    //         />
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">Email</label>
-    //         <input
-    //           type="email"
-    //           value={filterRaw.email}
-    //           onChange={(e) => {
-    //             handleSearchInput("email", e.target.value);
-    //           }}
-    //         />
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">State</label>
-    //         <select
-    //           name=""
-    //           id=""
-    //           value={filterRaw.state}
-    //           onChange={(e) => {
-    //             handleSearchInput("state", e.target.value);
-    //           }}
-    //         >
-    //           <option value="">--select--</option>
-    //           {getPresentPlace.stateArray?.map((list) => (
-    //             <>
-    //               <option value={list}>{list}</option>
-    //             </>
-    //           ))}
-    //         </select>
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">District</label>
-    //         <select
-    //           name=""
-    //           id=""
-    //           value={filterRaw.district}
-    //           onChange={(e) => {
-    //             handleSearchInput("district", e.target.value);
-    //           }}
-    //         >
-    //           <option value="">--select--</option>
-    //           {getPresentPlace.districtArray?.map((list) => (
-    //             <>
-    //               <option value={list}>{list}</option>
-    //             </>
-    //           ))}
-    //         </select>
-    //       </span>
-    //       <span>
-    //         <label htmlFor="">Country</label>
-    //         <select
-    //           name=""
-    //           id=""
-    //           value={filterRaw.country}
-    //           onChange={(e) => {
-    //             handleSearchInput("country", e.target.value);
-    //           }}
-    //         >
-    //           <option value="">--select--</option>
-    //           {getPresentPlace.countryArray?.map((list) => (
-    //             <>
-    //               <option value={list}>{list}</option>
-    //             </>
-    //           ))}
-    //         </select>
-    //       </span>
-    //     </div>
-    //   </div>
-    //   {openSlide && (
-    //     <div
-    //       className={`${styles.filters} ${
-    //         openSlide === true ? styles.slideIn : styles.slideOut
-    //       }`}
-    //     >
-    //       <div className={styles.minorfilters}>
-    //         <span>
-    //           <label htmlFor="hot">Hot</label>
-    //           <input
-    //             type="checkbox"
-    //             id="hot"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.hot === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("hot", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-    //         <span>
-    //           <label htmlFor="followup">Follow Up</label>
-    //           <input
-    //             type="checkbox"
-    //             id="followup"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.followUp === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("followUp", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-    //         <span>
-    //           <label htmlFor="demo">Demo</label>
-    //           <input
-    //             type="checkbox"
-    //             id="demo"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.demo === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("demo", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-    //         <span>
-    //           <label htmlFor="installation">Installation</label>
-    //           <input
-    //             type="checkbox"
-    //             id="installation"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.installation === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("installation", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-
-    //         <span>
-    //           <label htmlFor="defaulter">Defaulter</label>
-    //           <input
-    //             type="checkbox"
-    //             id="defaulter"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.defaulter === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("defaulter", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-    //         <span>
-    //           <label htmlFor="recovery">Recovery</label>
-    //           <input
-    //             type="checkbox"
-    //             id="recovery"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.recovery === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("recovery", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-    //         <span>
-    //           <label htmlFor="lost">Lost</label>
-    //           <input
-    //             type="checkbox"
-    //             id="lost"
-    //             className={styles["checkbox-input"]}
-    //             checked={filterRaw.lost === true}
-    //             onChange={(e) => {
-    //               handleCheckboxInput("lost", e.target.checked);
-    //             }}
-    //           />
-    //         </span>
-    //         <span
-    //           style={{
-    //             display: "flex",
-    //             alignItems: "left",
-    //             justifyContent: "left",
-    //             width: "100%",
-    //           }}
-    //         >
-    //           <label htmlFor="pincode">Pincode </label>
-    //           <input
-    //             type="text"
-    //             id="pincode"
-    //             style={{ padding: " 2px 0px", width: "52%" }}
-    //             value={filterRaw.pincode}
-    //             onChange={(e) => {
-    //               handleSearchInput("pincode", e.target.value);
-    //             }}
-    //           />
-    //         </span>
-    //       </div>
-    //     </div>
-    //   )}
-    //   <div className={styles.btn}>
-    //     <button
-    //       onClick={() => {
-    //         window.location.reload();
-    //       }}
-    //     >
-    //       Reset
-    //     </button>
-    //     <button>Print</button>
-    //     <button onClick={handleExcelDownload}>Excel</button>
-    //     <button onClick={handleRedirectClient}>View</button>
-    //     <button
-    //       onClick={() => {
-    //         handleSearchData();
-    //         setIsSearch(true);
-    //       }}
-    //     >
-    //       Search
-    //     </button>
-    //     <button
-    //       onClick={() => {
-    //         handleDuplicateData();
-    //         setIsDuplicate(true);
-    //         setIsSearchDuplicate(true);
-    //       }}
-    //     >
-    //       Duplicate Tracker
-    //     </button>
-    //     <button
-    //       onClick={() => {
-    //         handleAndMergeInThreeDB(1);
-    //         setIsMigrate(true);
-    //       }}
-    //     >
-    //       Migrate
-    //     </button>
-    //   </div>
-    //   {isLoading && (
-    //     <span style={{ textAlign: "center", width: "100%" }}>
-    //       <h1 style={{ textAlign: "center" }}>Loading... Please Wait</h1>
-    //     </span>
-    //   )}
-    //   {!isLoading && isSearch && fetchedRawData.result?.length === 0 && (
-    //     <span style={{ textAlign: "center", width: "100%" }}>
-    //       <h1 style={{ textAlign: "center" }}>No Data Found</h1>
-    //     </span>
-    //   )}
-
-    //   {/* SEARCHING RECORD FROM RAW DB */}
-    //   {!isLoading && fetchedRawData.result?.length > 0 && (
-    //     <div className={styles.tablediv}>
-    //       <div className={styles["tableheader"]}>
-    //         <h2>{searchFrom}</h2>
-    //       </div>
-    //       <div className={styles.fetchrawdatadiv}>
-    //         <h2>
-    //           Total Record Found :{" "}
-    //           {fetchedRawData.limit < fetchedRawData.totalCount
-    //             ? `${
-    //                 Math.ceil(
-    //                   fetchedRawData.totalCount / fetchedRawData.limit
-    //                 ) === fetchedRawData.page
-    //                   ? fetchedRawData.totalCount -
-    //                     fetchedRawData.limit * (fetchedRawData.page - 1)
-    //                   : fetchedRawData.limit
-    //               } of ${fetchedRawData.totalCount} `
-    //             : `${fetchedRawData.totalCount} of ${fetchedRawData.totalCount} `}{" "}
-    //         </h2>
-
-    //         <div className={styles.pagebtn}>
-    //           <button
-    //             disabled={page === 1}
-    //             onClick={() => {
-    //               handleSearchData(page - 1);
-    //             }}
-    //           >
-    //             Prev
-    //           </button>
-    //           <span>
-    //             {" "}
-    //             {page} of {totalPageSize}
-    //           </span>
-    //           <button
-    //             disabled={page === totalPageSize}
-    //             onClick={() => {
-    //               handleSearchData(page + 1);
-    //             }}
-    //           >
-    //             Next
-    //           </button>
-    //         </div>
-    //       </div>
-    //       <div className={styles.tables}>
-    //         <table>
-    //           <thead>
-    //             <tr>
-    //               <th>
-    //                 <span id={styles.selectAll}>
-    //                   <input
-    //                     type="checkbox"
-    //                     className={styles["checkbox-input-table"]}
-    //                     checked={
-    //                       selectedClients?.length ===
-    //                         fetchedRawData.result?.length &&
-    //                       fetchedRawData.result?.length > 0
-    //                     }
-    //                     onChange={handleSelectAll}
-    //                   />
-    //                   Select All ({selectedClients.length})
-    //                 </span>
-    //               </th>
-    //               <th>SrNo</th>
-    //               <th>Client Id</th>
-    //               <th>Shop Name</th>
-    //               <th>Client Name</th>
-    //               <th>Email 1</th>
-    //               <th>Email 2</th>
-    //               <th>Email 3</th>
-    //               <th>Mobile 1</th>
-    //               <th>Mobile 2</th>
-    //               <th>Mobile 3 </th>
-    //               <th>Address</th>
-    //               <th>Pincode</th>
-    //               <th>District</th>
-    //               <th>State</th>
-    //               <th>Delete</th>
-    //             </tr>
-    //           </thead>
-    //           <tbody>
-    //             {(fetchedRawData?.result
-    //               ? fetchedRawData?.result
-    //               : excelData || []
-    //             ).map((item, idx) => [
-    //               <tr
-    //                 onClick={() => {
-    //                   handleCheckboxChange(item.client_id);
-    //                 }}
-    //               >
-    //                 <td>
-    //                   <input
-    //                     type="checkbox"
-    //                     className={styles["checkbox-input-table"]}
-    //                     checked={selectedClients.includes(item.client_id)}
-    //                     onChange={() => {
-    //                       handleCheckboxChange(item.client_id);
-    //                     }}
-    //                   />
-    //                 </td>
-    //                 <td>{idx + 1}</td>
-    //                 <td>{item.client_id}</td>
-    //                 <td>{item.optical_name1_db}</td>
-    //                 <td>{item.client_name_db}</td>
-    //                 <td>{item.email_1_db}</td>
-    //                 <td>{item.email_2_db}</td>
-    //                 <td>{item.email_3_db}</td>
-    //                 <td>{item.mobile_1_db}</td>
-    //                 <td>{item.mobile_2_db}</td>
-    //                 <td>{item.mobile_3_db}</td>
-    //                 <td>{item.address_1_db}</td>
-    //                 <td>{item.pincode_db}</td>
-    //                 <td>{item.district_db}</td>
-    //                 <td>{item.state_db}</td>
-    //                 <td>
-    //                   <AiTwotoneDelete
-    //                     onClick={() => {
-    //                       handleDelete(item.client_id);
-    //                     }}
-    //                   />
-    //                 </td>
-    //               </tr>,
-    //             ])}
-    //           </tbody>
-    //         </table>
-    //       </div>
-    //       <div className={styles.btndiv}>
-    //         <button
-    //           className={styles.custombtn}
-    //           onClick={handleFetchRawDataClose}
-    //         >
-    //           Close
-    //         </button>
-    //       </div>
-    //     </div>
-    //   )}
-
-    //   {/* FINDING DUPLICATE BY SEARCHING RECORDS */}
-    //   {!isLoading && searchDuplicateRecord.result?.length > 0 && (
-    //     <div className={styles.tablediv}>
-    //       <div className={styles.duplicaterecorddiv}>
-    //         <h2>
-    //           Total Duplicate Record Found in Raw :{" "}
-    //           {`${searchDuplicateRecord.result?.length} of ${searchDuplicateRecord.totalRawRecord}`}
-    //         </h2>
-    //         <div className={styles.pagebtn}>
-    //           <button
-    //             disabled={page === 1}
-    //             onClick={() => {
-    //               handleSearchData(page - 1);
-    //             }}
-    //           >
-    //             Prev
-    //           </button>
-    //           <span>
-    //             {" "}
-    //             {page} of {totalPageSize}
-    //           </span>
-    //           <button
-    //             disabled={page === totalPageSize}
-    //             onClick={() => {
-    //               handleSearchData(page + 1);
-    //             }}
-    //           >
-    //             Next
-    //           </button>
-    //         </div>
-    //       </div>
-    //       <div className={styles.tables}>
-    //         <table>
-    //           <thead>
-    //             <tr>
-    //               <th>
-    //                 <span id={styles.selectAll}>
-    //                   <input
-    //                     type="checkbox"
-    //                     className={styles["checkbox-input-table"]}
-    //                     checked={
-    //                       selectedClients?.length === excelData?.length &&
-    //                       excelData?.length > 0
-    //                     }
-    //                     onChange={handleSelectAll}
-    //                   />
-    //                   Select All ({selectedClients.length})
-    //                 </span>
-    //               </th>
-    //               <th>SrNo</th>
-    //               <th>Client Id</th>
-    //               <th>Shop Name 1</th>
-    //               <th>Shop Name 2</th>
-    //               <th>Shop Name 3</th>
-    //               <th>Client Name</th>
-    //               <th>Email 1</th>
-    //               <th>Email 2</th>
-    //               <th>Email 3</th>
-    //               <th>Mobile 1</th>
-    //               <th>Mobile 2</th>
-    //               <th>Mobile 3</th>
-    //               <th>Address</th>
-    //               <th>Pincode</th>
-    //               <th>District</th>
-    //               <th>State</th>
-    //               <th>Country</th>
-    //               <th>Delete</th>
-    //             </tr>
-    //           </thead>
-    //           <tbody>
-    //             {(searchDuplicateRecord.result || []).map((item, idx) => [
-    //               <tr>
-    //                 <td>
-    //                   <input
-    //                     type="checkbox"
-    //                     className={styles["checkbox-input-table"]}
-    //                     checked={selectedClients.includes(item.client_id)}
-    //                     onChange={() => {
-    //                       handleCheckboxChange(item.client_id);
-    //                     }}
-    //                   />
-    //                 </td>
-    //                 <td>{idx + 1}</td>
-    //                 <td>
-    //                   <input
-    //                     type="radio"
-    //                     name="clientId"
-    //                     // checked={fields.clientId === item.client_id}
-    //                     onChange={() => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleFieldsChange("clientId", item.client_id);
-    //                     }}
-    //                   />{" "}
-    //                   {item.client_id}
-    //                 </td>
-    //                 <td className={styles.tds}>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="opticalname"
-    //                     checked={selectedOpticalName.some(
-    //                       (el) => el.key === `${idx}1_opto1`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforOpticalName(
-    //                         e,
-    //                         `${idx}1_opto1`,
-    //                         item.optical_name1_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.optical_name1_db}
-    //                 </td>
-    //                 <td className={styles.tds}>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="opticalname"
-    //                     checked={selectedOpticalName.some(
-    //                       (el) => el.key === `${idx}1_opto2`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforOpticalName(
-    //                         e,
-    //                         `${idx}1_opto2`,
-    //                         item.optical_name2_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.optical_name2_db}
-    //                 </td>
-    //                 <td className={styles.tds}>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="opticalname"
-    //                     checked={selectedOpticalName.some(
-    //                       (el) => el.key === `${idx}1_opto3`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforOpticalName(
-    //                         e,
-    //                         `${idx}1_opto3`,
-    //                         item.optical_name1_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.optical_name3_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="radio"
-    //                     name="clientname"
-    //                     // checked={fields.clientName === item.client_name_db}
-    //                     onChange={() => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleFieldsChange("clientName", item.client_name_db);
-    //                     }}
-    //                   />{" "}
-    //                   {item.client_name_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="email1"
-    //                     checked={selectedEmail.some(
-    //                       (el) => el.key === `${idx}1`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforEmail(
-    //                         e,
-    //                         `${idx}1`,
-    //                         item.email_1_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.email_1_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="email2"
-    //                     checked={selectedEmail.some(
-    //                       (el) => el.key === `${idx}2`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforEmail(
-    //                         e,
-    //                         `${idx}2`,
-    //                         item.email_2_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.email_2_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="email3"
-    //                     checked={selectedEmail.some(
-    //                       (el) => el.key === `${idx}3`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforEmail(
-    //                         e,
-    //                         `${idx}3`,
-    //                         item.email_3_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.email_3_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="mobile1"
-    //                     checked={selectedMobile.some(
-    //                       (item) => item.key === `${idx}1`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforMobile(
-    //                         e,
-    //                         `${idx}1`,
-    //                         item.mobile_1_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.mobile_1_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="mobile2"
-    //                     checked={selectedMobile.some(
-    //                       (item) => item.key === `${idx}2`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforMobile(
-    //                         e,
-    //                         `${idx}2`,
-    //                         item.mobile_2_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.mobile_2_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="mobile3"
-    //                     checked={selectedMobile.some(
-    //                       (e) => e.key === `${idx}3`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforMobile(
-    //                         e,
-    //                         `${idx}3`,
-    //                         item.mobile_3_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.mobile_3_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="checkbox"
-    //                     name="address1"
-    //                     checked={selectedAddress.some(
-    //                       (item) => item.key === `${idx}1address`
-    //                     )}
-    //                     onChange={(e) => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleSearchDuplicateCheckBoxforAddress(
-    //                         e,
-    //                         `${idx}1address`,
-    //                         item.address_1_db
-    //                       );
-    //                     }}
-    //                   />{" "}
-    //                   {item.address_1_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="radio"
-    //                     name="pincode"
-    //                     // checked={fields.pincode === item.pincode_db}
-    //                     onChange={() => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleFieldsChange("pincode", item.pincode_db);
-    //                     }}
-    //                   />{" "}
-    //                   {item.pincode_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="radio"
-    //                     name="district"
-    //                     // checked={fields.district === item.district_db}
-    //                     onChange={() => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleFieldsChange("district", item.district_db);
-    //                     }}
-    //                   />{" "}
-    //                   {item.district_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="radio"
-    //                     name="state"
-    //                     // checked={fields.state === item.state_db}
-    //                     onChange={() => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleFieldsChange("state", item.state_db);
-    //                     }}
-    //                   />{" "}
-    //                   {item.state_db}
-    //                 </td>
-    //                 <td>
-    //                   {" "}
-    //                   <input
-    //                     type="radio"
-    //                     name="country"
-    //                     // checked={fields.country === item.country_db}
-    //                     onChange={() => {
-    //                       if (!selectedClients.includes(item.client_id)) {
-    //                         setSelectedClients((prev) => [
-    //                           ...prev,
-    //                           item.client_id,
-    //                         ]);
-    //                       }
-    //                       handleFieldsChange("country", item.country_db);
-    //                     }}
-    //                   />{" "}
-    //                   {item.country_db}
-    //                 </td>
-
-    //                 <td>
-    //                   <AiTwotoneDelete
-    //                     onClick={() => {
-    //                       handleDelete(item.client_id);
-    //                     }}
-    //                   />
-    //                 </td>
-    //               </tr>,
-    //             ])}
-    //           </tbody>
-    //         </table>
-    //       </div>
-    //       <div className={styles["custom-buttondiv"]}>
-    //         <button
-    //           className={styles.custombtn}
-    //           onClick={handleSearchDuplicateMergeAndDelete}
-    //         >
-    //           Merge
-    //         </button>
-    //         <button
-    //           className={styles.custombtn}
-    //           onClick={handleSearchDuplicateCancel}
-    //         >
-    //           Cancel
-    //         </button>
-    //       </div>
-    //       <div className={styles.newtable}>
-    //         <table>
-    //           <thead>
-    //             <tr>
-    //               <th>Client Id</th>
-    //               <th>Shop Name 1</th>
-    //               <th>Shop Name 2</th>
-    //               <th>Shop Name 3</th>
-    //               <th>Client Name</th>
-    //               <th>Email 1</th>
-    //               <th>Email 2</th>
-    //               <th>Email 3</th>
-    //               <th>Mobile 1</th>
-    //               <th>Mobile 2</th>
-    //               <th>Mobile 3</th>
-    //               <th>Address 1</th>
-    //               <th>Address 2</th>
-    //               <th>Address 3</th>
-    //               <th>Pincode</th>
-    //               <th>District</th>
-    //               <th>State</th>
-    //               <th>Country</th>
-    //             </tr>
-    //           </thead>
-    //           <tbody>
-    //             <tr>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.clientId} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.opticalName1} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.opticalName2} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.opticalName3} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.clientName} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.email1} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.email2} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.email3} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.mobile1} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.mobile2} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.mobile3} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.address1} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.address2} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.address3} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.pincode} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.district} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.state} />
-    //               </td>
-    //               <td>
-    //                 <input type="text" readOnly value={fields.country} />
-    //               </td>
-    //             </tr>
-    //             ,
-    //           </tbody>
-    //         </table>
-    //       </div>
-    //     </div>
-    //   )}
-
-    //   {/* FETCHING ALL DUPLICATE FROM RAW DB */}
-    //   {!isLoading && isDuplicate && duplicateRecord?.arr?.length > 0 && (
-    //     <div className={styles.tablediv}>
-    //       <div className={styles.duplicaterecorddiv}>
-    //         <h2>
-    //           Total Duplicate Groups : {duplicateRecord?.arr?.length} of{" "}
-    //           {totalDuplicateRecordCount} / Total{" "}
-    //           {duplicateRecord.totalRawRecordCount} of Raw
-    //         </h2>
-    //         <div className={styles.pagebtn}>
-    //           <button
-    //             disabled={page === 1}
-    //             onClick={() => {
-    //               handleSearchData(page - 1);
-    //             }}
-    //           >
-    //             Prev
-    //           </button>
-    //           <span>
-    //             {" "}
-    //             {page} of {totalPageSize}
-    //           </span>
-    //           <button
-    //             disabled={page === totalPageSize}
-    //             onClick={() => {
-    //               handleSearchData(page + 1);
-    //             }}
-    //           >
-    //             Next
-    //           </button>
-    //         </div>
-    //       </div>
-    //       {duplicateRecord?.arr?.map((group, idx) => (
-    //         <div className={styles.tables} key={idx}>
-    //           <h2>Total Match Duplicated : {group?.length}</h2>
-    //           <table>
-    //             <thead>
-    //               <tr>
-    //                 <th>
-    //                   <span id={styles.selectAll}>
-    //                     <input
-    //                       type="checkbox"
-    //                       className={styles["checkbox-input-table"]}
-    //                       checked={
-    //                         duplicateRecord?.arr[idx].every((doc) =>
-    //                           selectedClients.includes(doc.client_id)
-    //                         ) && group.length > 0
-    //                       }
-    //                       onChange={() => {
-    //                         handleSelectAllMergeDelete(idx);
-    //                       }}
-    //                     />
-    //                     Select All ({selectedClients.length})
-    //                   </span>
-    //                 </th>
-    //                 <th>SrNo</th>
-    //                 <th>Client Id</th>
-    //                 <th>Shop Name</th>
-    //                 <th>Client Name</th>
-    //                 <th>Email 1</th>
-    //                 <th>Email 2</th>
-    //                 <th>Email 3</th>
-    //                 <th>Mobile 1</th>
-    //                 <th>Mobile 2</th>
-    //                 <th>Mobile 3</th>
-    //                 <th>Address</th>
-    //                 <th>Pincode</th>
-    //                 <th>District</th>
-    //                 <th>State</th>
-    //                 <th>Merge</th>
-    //                 <th>Delete</th>
-    //               </tr>
-    //             </thead>
-    //             <tbody>
-    //               {(group || []).map((item, idx) => [
-    //                 <tr>
-    //                   <td>
-    //                     <input
-    //                       type="radio"
-    //                       className={styles["checkbox-input-table"]}
-    //                       checked={selectedClients.includes(item.client_id)}
-    //                     />
-    //                   </td>
-    //                   <td>{idx + 1}</td>
-    //                   <td>{item.client_id}</td>
-    //                   <td>{item.optical_name1_db}</td>
-    //                   <td>{item.client_name_db}</td>
-    //                   <td>{item.email_1_db}</td>
-    //                   <td>{item.email_2_db}</td>
-    //                   <td>{item.email_3_db}</td>
-    //                   <td>{item.mobile_1_db}</td>
-    //                   <td>{item.mobile_2_db}</td>
-    //                   <td>{item.mobile_3_db}</td>
-    //                   <td>{item.address_1_db}</td>
-    //                   <td>{item.pincode_db}</td>
-    //                   <td>{item.district_db}</td>
-    //                   <td>{item.state_db}</td>
-    //                   <td>
-    //                     <TbArrowMerge
-    //                       style={{ fontSize: "20px", cursor: "pointer" }}
-    //                       onClick={() =>
-    //                         handleAllMergeAndDelete(item.client_id)
-    //                       }
-    //                     />
-    //                   </td>
-    //                   <td>
-    //                     <AiTwotoneDelete
-    //                       onClick={() => {
-    //                         handleDelete(item.client_id);
-    //                       }}
-    //                     />
-    //                   </td>
-    //                 </tr>,
-    //               ])}
-    //             </tbody>
-    //           </table>
-    //         </div>
-    //       ))}
-    //       <div className={styles.btndiv}>
-    //         <button
-    //           className={styles.custombtn}
-    //           onClick={handleDuplicateRecordClose}
-    //         >
-    //           Close
-    //         </button>
-    //       </div>
-    //     </div>
-    //   )}
-    //   {!isLoading && isMigrate && duplicateCheckerThreeDB.totalCount > 0 && (
-    //     <div className={styles.tablediv}>
-    //       <div className={styles.tableheader}>
-    //         <h2>Migrate Data</h2>
-    //       </div>
-    //       <div className={styles.duplicaterecorddiv}>
-    //         <h2>
-    //           Total Duplicate Groups :{" "}
-    //           {`${duplicateCheckerThreeDB.totalCount} of ${duplicateCheckerThreeDB.totalMigrateCount} `}
-    //         </h2>
-    //         <div
-    //           style={{
-    //             display: "flex",
-    //             gap: "40px",
-    //             alignItems: "center",
-    //             justifyContent: "center",
-    //           }}
-    //         >
-    //           <div className={styles.pagebtn}>
-    //             <button
-    //               disabled={page === 1}
-    //               style={{ backgroundColor: page === 1 ? "lightgray" : "" }}
-    //               onClick={() => {
-    //                 handleAndMergeInThreeDB(page - 1);
-    //               }}
-    //             >
-    //               Prev
-    //             </button>
-    //             <span>
-    //               {" "}
-    //               {page} of {totalPageSize}
-    //             </span>
-    //             <button
-    //               disabled={page === totalPageSize}
-    //               style={{
-    //                 backgroundColor: page === totalPageSize ? "lightgray" : "",
-    //               }}
-    //               onClick={() => {
-    //                 handleAndMergeInThreeDB(page + 1);
-    //               }}
-    //             >
-    //               Next
-    //             </button>
-    //           </div>
-    //           <button
-    //             className={styles.custombtn}
-    //             onClick={handleDuplicateRecordClose}
-    //           >
-    //             Close
-    //           </button>
-    //         </div>
-    //       </div>
-    //       <h2 style={{ width: "100%", textAlign: "end" }}>
-    //         Note: Get filtered by ClientName, OpticalName, Pincode
-    //       </h2>
-    //       {duplicateCheckerThreeDB.duplicates.map((group, groupIdx) => (
-    //         <div className={styles.threedbcol}>
-    //           <div className={styles.tablethreedb} key={groupIdx}>
-    //             <h2>Total Raw Duplicated : {group.rawCount}</h2>
-    //             <table>
-    //               <thead>
-    //                 <tr>
-    //                   <th>
-    //                     <span id={styles.selectAll}>
-    //                       Select ({selectNewDataOption.length})
-    //                     </span>
-    //                   </th>
-    //                   <th>SrNo</th>
-    //                   <th>Client Id</th>
-    //                   <th>Shop Name 1</th>
-    //                   <th>Shop Name 2</th>
-    //                   <th>Shop Name 3</th>
-    //                   <th>Client Name</th>
-    //                   <th>Email 1</th>
-    //                   <th>Email 2</th>
-    //                   <th>Email 3</th>
-    //                   <th>Mobile 1</th>
-    //                   <th>Mobile 2</th>
-    //                   <th>Mobile 3</th>
-    //                   <th>Address</th>
-    //                   <th>Pincode</th>
-    //                   <th>District</th>
-    //                   <th>State</th>
-    //                   <th>Country</th>
-    //                 </tr>
-    //               </thead>
-    //               <tbody>
-    //                 {(group.rawDocs || []).map((item, idx) => [
-    //                   <tr
-    //                   // onClick={(e) => {
-    //                   //   handleSelectNewDataOption(
-    //                   //     e,
-    //                   //     item.client_id,
-    //                   //     groupIdx
-    //                   //   );
-    //                   // }}
-    //                   >
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         className={styles["checkbox-input-table"]}
-    //                         checked={selectNewDataOption.includes(
-    //                           item.client_id
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleSelectNewDataOption(
-    //                             e,
-    //                             item.client_id,
-    //                             groupIdx
-    //                           );
-    //                         }}
-    //                       />
-    //                     </td>
-    //                     <td>{idx + 1}</td>
-    //                     <td>
-    //                       {" "}
-    //                       <input
-    //                         type="radio"
-    //                         name="clientId"
-    //                         onChange={() => {
-    //                           handleUpdateInput("clientId", item.client_id);
-    //                         }}
-    //                       />{" "}
-    //                       {item.client_id}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedOpticalName.some(
-    //                           (el) => el.key === `${idx}${groupIdx}r1`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleCheckBoxforOpticalName(
-    //                             e,
-    //                             `${idx}${groupIdx}r1`,
-    //                             item.optical_name1_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.optical_name1_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedOpticalName.some(
-    //                           (el) => el.key === `${idx}${groupIdx}r2`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleCheckBoxforOpticalName(
-    //                             e,
-    //                             `${idx}${groupIdx}r2`,
-    //                             item.optical_name2_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.optical_name2_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedOpticalName.some(
-    //                           (el) => el.key === `${idx}${groupIdx}r3`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleCheckBoxforOpticalName(
-    //                             e,
-    //                             `${idx}${groupIdx}r3`,
-    //                             item.optical_name3_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.optical_name3_db}
-    //                     </td>
-    //                     <td>
-    //                       {" "}
-    //                       <input
-    //                         type="radio"
-    //                         name="client"
-    //                         onChange={() => {
-    //                           handleUpdateInput(
-    //                             "clientName",
-    //                             item.client_name_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.client_name_db}
-    //                     </td>
-
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedEmail.some(
-    //                           (el) => el.key === `${groupIdx}_email1_${idx}`
-    //                         )}
-    //                         onChange={(e) =>
-    //                           hanldeCheckBoxforEmail(
-    //                             e,
-    //                             `${groupIdx}_email1_${idx}`,
-    //                             item.email_1_db
-    //                           )
-    //                         }
-    //                       />{" "}
-    //                       {item.email_1_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedEmail.some(
-    //                           (item) => item.key === `${groupIdx}_email2_${idx}`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           hanldeCheckBoxforEmail(
-    //                             e,
-    //                             `${groupIdx}_email2_${idx}`,
-    //                             item.email_2_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.email_2_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedEmail.some(
-    //                           (item) => item.key === `${groupIdx}_email3_${idx}`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           hanldeCheckBoxforEmail(
-    //                             e,
-    //                             `${groupIdx}_email3_${idx}`,
-    //                             item.email_3_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.email_3_db}
-    //                     </td>
-
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedMobile.some(
-    //                           (item) => item.key === `1${idx}`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleCheckBoxForMobile(
-    //                             e,
-    //                             `1${idx}`,
-    //                             item.mobile_1_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.mobile_1_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedMobile.some(
-    //                           (item) => item.key === `2${idx}`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleCheckBoxForMobile(
-    //                             e,
-    //                             `2${idx}`,
-    //                             item.mobile_2_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.mobile_2_db}
-    //                     </td>
-    //                     <td>
-    //                       {" "}
-    //                       <input
-    //                         type="checkbox"
-    //                         checked={selectedMobile.some(
-    //                           (item) => item.key === `3${idx}`
-    //                         )}
-    //                         onChange={(e) => {
-    //                           handleCheckBoxForMobile(
-    //                             e,
-    //                             `3${idx}`,
-    //                             item.mobile_3_db
-    //                           );
-    //                         }}
-    //                       />{" "}
-    //                       {item.mobile_3_db}
-    //                     </td>
-    //                     <td>
-    //                       {" "}
-    //                       <input
-    //                         type="radio"
-    //                         name="address"
-    //                         onChange={() => {
-    //                           handleUpdateInput("address", item.address_1_db);
-    //                         }}
-    //                       />{" "}
-    //                       {item.address_1_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="radio"
-    //                         name="pincode"
-    //                         onChange={() => {
-    //                           handleUpdateInput("pincode", item.pincode_db);
-    //                         }}
-    //                       />{" "}
-    //                       {item.pincode_db}
-    //                     </td>
-    //                     <td>
-    //                       {" "}
-    //                       <input
-    //                         type="radio"
-    //                         name="district"
-    //                         onChange={() => {
-    //                           handleUpdateInput("district", item.district_db);
-    //                         }}
-    //                       />{" "}
-    //                       {item.district_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="radio"
-    //                         name="state"
-    //                         onChange={() => {
-    //                           handleUpdateInput("state", item.state_db);
-    //                         }}
-    //                       />{" "}
-    //                       {item.state_db}
-    //                     </td>
-    //                     <td>
-    //                       <input
-    //                         type="radio"
-    //                         name="country"
-    //                         onChange={() => {
-    //                           handleUpdateInput("country", item.country_db);
-    //                         }}
-    //                       />{" "}
-    //                       {item.country_db}
-    //                     </td>
-    //                   </tr>,
-    //                 ])}
-    //               </tbody>
-    //             </table>
-    //           </div>
-    //           <div className={styles.tablethreedb} key={`client-${groupIdx}`}>
-    //             <h2>Total Client Duplicated : {group.clientCount}</h2>
-    //             {group.clientCount > 0 ? (
-    //               <table>
-    //                 <thead>
-    //                   <tr>
-    //                     <th>
-    //                       <span id={styles.selectAll}>
-    //                         Select ({selectNewDataOption.length})
-    //                       </span>
-    //                     </th>
-    //                     <th>SrNo</th>
-    //                     <th>Client Id</th>
-    //                     <th>Shop Name 1</th>
-    //                     <th>Shop Name 2</th>
-    //                     <th>Shop Name 3</th>
-    //                     <th>Client Name</th>
-    //                     <th>Email 1</th>
-    //                     <th>Email 2</th>
-    //                     <th>Email 3</th>
-    //                     <th>Mobile 1</th>
-    //                     <th>Mobile 2</th>
-    //                     <th>Mobile 3</th>
-    //                     <th>Address</th>
-    //                     <th>Pincode</th>
-    //                     <th>District</th>
-    //                     <th>State</th>
-    //                     <th>Country</th>
-    //                   </tr>
-    //                 </thead>
-    //                 <tbody>
-    //                   {(group.fuzzyMatchedClients || []).map((item, idx) => [
-    //                     <tr
-    //                     // onClick={(e) => {
-    //                     //   handleSelectNewDataOption(
-    //                     //     e,
-    //                     //     item.client_id,
-    //                     //     groupIdx
-    //                     //   );
-    //                     // }}
-    //                     >
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           className={styles["checkbox-input-table"]}
-    //                           checked={selectNewDataOption.includes(
-    //                             item.client_id
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleSelectNewDataOption(
-    //                               e,
-    //                               item.client_id,
-    //                               groupIdx
-    //                             );
-    //                           }}
-    //                         />
-    //                       </td>
-    //                       <td>{idx + 1}</td>
-    //                       <td>
-    //                         <input
-    //                           type="radio"
-    //                           name="clientId"
-    //                           onChange={() => {
-    //                             handleUpdateInput("clientId", item.client_id);
-    //                           }}
-    //                         />{" "}
-    //                         {item.client_id}
-    //                       </td>
-    //                       <td>
-    //                         {" "}
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedOpticalName.some(
-    //                             (el) => el.key === `${idx}${groupIdx}-opto2`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleCheckBoxforOpticalName(
-    //                               e,
-    //                               `${idx}${groupIdx}-opto2`,
-    //                               item.optical_name1_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.optical_name1_db}
-    //                       </td>
-
-    //                       <td>
-    //                         {" "}
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedOpticalName.some(
-    //                             (el) => el.key === `${idx}${groupIdx}-opto2c2`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleCheckBoxforOpticalName(
-    //                               e,
-    //                               `${idx}${groupIdx}-opto2c2`,
-    //                               item.optical_name2_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.optical_name2_db}
-    //                       </td>
-    //                       <td>
-    //                         {" "}
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedOpticalName.some(
-    //                             (el) => el.key === `${idx}${groupIdx}-opto2c3`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleCheckBoxforOpticalName(
-    //                               e,
-    //                               `${idx}${groupIdx}-opto2c3`,
-    //                               item.optical_name3_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.optical_name3_db}
-    //                       </td>
-    //                       <td>
-    //                         {" "}
-    //                         <input
-    //                           type="radio"
-    //                           name="client"
-    //                           id={idx}
-    //                           onChange={() => {
-    //                             handleUpdateInput(
-    //                               "clientName",
-    //                               item.client_name_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.client_name_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedEmail.some(
-    //                             (el) => el.key === `${groupIdx}_email4_${idx}`
-    //                           )}
-    //                           onChange={(e) =>
-    //                             hanldeCheckBoxforEmail(
-    //                               e,
-    //                               `${groupIdx}_email4_${idx}`,
-    //                               item.email_1_db
-    //                             )
-    //                           }
-    //                         />{" "}
-    //                         {item.email_1_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedEmail.some(
-    //                             (item) =>
-    //                               item.key === `${groupIdx}_email5_${idx}`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             hanldeCheckBoxforEmail(
-    //                               e,
-    //                               `${groupIdx}_email5_${idx}`,
-    //                               item.email_2_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.email_2_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedEmail.some(
-    //                             (item) =>
-    //                               item.key === `${groupIdx}_email6_${idx}`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             hanldeCheckBoxforEmail(
-    //                               e,
-    //                               `${groupIdx}_email6_${idx}`,
-    //                               item.email_3_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.email_3_db}
-    //                       </td>
-
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedMobile.some(
-    //                             (item) => item.key === `4${idx}`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleCheckBoxForMobile(
-    //                               e,
-    //                               `4${idx}`,
-    //                               item.mobile_1_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.mobile_1_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedMobile.some(
-    //                             (item) => item.key === `5${idx}`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleCheckBoxForMobile(
-    //                               e,
-    //                               `5${idx}`,
-    //                               item.mobile_2_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.mobile_2_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="checkbox"
-    //                           checked={selectedMobile.some(
-    //                             (item) => item.key === `6${idx}`
-    //                           )}
-    //                           onChange={(e) => {
-    //                             handleCheckBoxForMobile(
-    //                               e,
-    //                               `6${idx}`,
-    //                               item.mobile_3_db
-    //                             );
-    //                           }}
-    //                         />{" "}
-    //                         {item.mobile_3_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="radio"
-    //                           name="address"
-    //                           onClick={() => {
-    //                             handleUpdateInput("address", item.address_1_db);
-    //                           }}
-    //                         />
-    //                         {item.address_1_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="radio"
-    //                           name="pincode"
-    //                           onClick={() => {
-    //                             handleUpdateInput("pincode", item.pincode_db);
-    //                           }}
-    //                         />{" "}
-    //                         {item.pincode_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="radio"
-    //                           name="district"
-    //                           onClick={() => {
-    //                             handleUpdateInput("district", item.district_db);
-    //                           }}
-    //                         />{" "}
-    //                         {item.district_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="radio"
-    //                           name="state"
-    //                           onClick={() => {
-    //                             handleUpdateInput("state", item.state_db);
-    //                           }}
-    //                         />{" "}
-    //                         {item.state_db}
-    //                       </td>
-    //                       <td>
-    //                         <input
-    //                           type="radio"
-    //                           name="country"
-    //                           onClick={() => {
-    //                             handleUpdateInput("country", item.country_db);
-    //                           }}
-    //                         />{" "}
-    //                         {item.country_db}
-    //                       </td>
-    //                     </tr>,
-    //                   ])}
-    //                 </tbody>
-    //               </table>
-    //             ) : (
-    //               <div
-    //                 style={{ height: "100%" }}
-    //                 className={styles["tablediv-header"]}
-    //               >
-    //                 <strong>No Record Found in User DB</strong>
-    //               </div>
-    //             )}
-    //           </div>
-    //           <div className={styles.tablethreedb} key={`user-${groupIdx}`}>
-    //             <h2>Total User Duplicated : {group.fuzzySubscriptionCount}</h2>
-    //             {group.fuzzySubscriptionCount > 0 ? (
-    //               <table>
-    //                 <thead>
-    //                   <tr>
-    //                     <th>
-    //                       <span id={styles.selectAll}>
-    //                         Select ({selectNewDataOption.length})
-    //                       </span>
-    //                     </th>
-    //                     <th>SrNo</th>
-    //                     <th>Client Id</th>
-    //                     <th>Shop Name</th>
-    //                     <th>Client Name</th>
-    //                     <th>Email 1</th>
-    //                     <th>Email 2</th>
-    //                     <th>Email 3</th>
-    //                     <th>Mobile 1</th>
-    //                     <th>Mobile 2</th>
-    //                     <th>Mobile 3</th>
-    //                     <th>Address</th>
-    //                     <th>Pincode</th>
-    //                     <th>District</th>
-    //                     <th>State</th>
-    //                     <th>Country</th>
-    //                   </tr>
-    //                 </thead>
-    //                 <tbody>
-    //                   {(group.fuzzyMatchedSubscriptions || []).map(
-    //                     (item, idx) => [
-    //                       <tr
-    //                       // onClick={(e) => {
-    //                       //   handleSelectNewDataOption(
-    //                       //     e,
-    //                       //     item.client_id,
-    //                       //     groupIdx
-    //                       //   );
-    //                       // }}
-    //                       >
-    //                         <td>
-    //                           <input
-    //                             type="checkbox"
-    //                             className={styles["checkbox-input-table"]}
-    //                             checked={selectNewDataOption.includes(
-    //                               item.client_id
-    //                             )}
-    //                             onChange={(e) => {
-    //                               handleSelectNewDataOption(
-    //                                 e,
-    //                                 item.client_id,
-    //                                 groupIdx
-    //                               );
-    //                             }}
-    //                           />
-    //                         </td>
-    //                         <td>{idx + 1}</td>
-    //                         <td>
-    //                           <input
-    //                             type="radio"
-    //                             name="client"
-    //                             onChange={() => {
-    //                               handleUpdateInput(
-    //                                 "clientName",
-    //                                 item.client_name_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.client_id}
-    //                         </td>
-    //                         <td>
-    //                           {" "}
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedOpticalName.some(
-    //                               (el) => el.key === `${idx}${groupIdx}-opto3`
-    //                             )}
-    //                             onChange={(e) => {
-    //                               handleCheckBoxforOpticalName(
-    //                                 e,
-    //                                 `${idx}${groupIdx}-opto3`,
-    //                                 item.optical_name1_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.optical_name1_db}
-    //                         </td>
-    //                         <td>
-    //                           <input type="radio" name="client" />{" "}
-    //                           {item.client_name_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedEmail.some(
-    //                               (el) =>
-    //                                 el.key === `${groupIdx}_email17_${idx}`
-    //                             )}
-    //                             onChange={(e) =>
-    //                               hanldeCheckBoxforEmail(
-    //                                 e,
-    //                                 `${groupIdx}_email7_${idx}`,
-    //                                 item.email_1_db
-    //                               )
-    //                             }
-    //                           />{" "}
-    //                           {item.email_1_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedEmail.some(
-    //                               (item) =>
-    //                                 item.key === `${groupIdx}_email8_${idx}`
-    //                             )}
-    //                             onChange={(e) => {
-    //                               hanldeCheckBoxforEmail(
-    //                                 e,
-    //                                 `${groupIdx}_email8_${idx}`,
-    //                                 item.email_2_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.email_2_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedEmail.some(
-    //                               (item) =>
-    //                                 item.key === `${groupIdx}_email9_${idx}`
-    //                             )}
-    //                             onChange={(e) => {
-    //                               hanldeCheckBoxforEmail(
-    //                                 e,
-    //                                 `${groupIdx}_email9_${idx}`,
-    //                                 item.email_3_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.email_3_db}
-    //                         </td>
-    //                         <td>
-    //                           {" "}
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedMobile.some(
-    //                               (item) => item.key === `7${idx}`
-    //                             )}
-    //                             onChange={(e) => {
-    //                               handleCheckBoxForMobile(
-    //                                 e,
-    //                                 `7${idx}`,
-    //                                 item.mobile_1_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.mobile_1_db}
-    //                         </td>
-    //                         <td>
-    //                           {" "}
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedMobile.some(
-    //                               (item) => item.key === `8${idx}`
-    //                             )}
-    //                             onChange={(e) => {
-    //                               handleCheckBoxForMobile(
-    //                                 e,
-    //                                 `8${idx}`,
-    //                                 item.mobile_2_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.mobile_2_db}
-    //                         </td>
-    //                         <td>
-    //                           {" "}
-    //                           <input
-    //                             type="checkbox"
-    //                             checked={selectedMobile.some(
-    //                               (item) => item.key === `9${idx}`
-    //                             )}
-    //                             onChange={(e) => {
-    //                               handleCheckBoxForMobile(
-    //                                 e,
-    //                                 `9${idx}`,
-    //                                 item.mobile_3_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.mobile_3_db}
-    //                         </td>
-
-    //                         <td>
-    //                           {" "}
-    //                           <input
-    //                             type="radio"
-    //                             name="address"
-    //                             onChange={() => {
-    //                               handleUpdateInput(
-    //                                 "address",
-    //                                 item.address_1_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.address_1_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="radio"
-    //                             name="pincode"
-    //                             onChange={() => {
-    //                               handleUpdateInput("pincode", item.pincode_db);
-    //                             }}
-    //                           />{" "}
-    //                           {item.pincode_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="radio"
-    //                             name="district"
-    //                             onChange={() => {
-    //                               handleUpdateInput(
-    //                                 "district",
-    //                                 item.district_db
-    //                               );
-    //                             }}
-    //                           />{" "}
-    //                           {item.district_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="radio"
-    //                             name="state"
-    //                             onChange={() => {
-    //                               handleUpdateInput("state", item.state_db);
-    //                             }}
-    //                           />{" "}
-    //                           {item.state_db}
-    //                         </td>
-    //                         <td>
-    //                           <input
-    //                             type="radio"
-    //                             name="country"
-    //                             onChange={() => {
-    //                               handleUpdateInput("country", item.country_db);
-    //                             }}
-    //                           />{" "}
-    //                           {item.country_db}
-    //                         </td>
-    //                       </tr>,
-    //                     ]
-    //                   )}
-    //                 </tbody>
-    //               </table>
-    //             ) : (
-    //               <div
-    //                 style={{ height: "100%" }}
-    //                 className={styles["tablediv-header"]}
-    //               >
-    //                 <strong>No Record Found in User DB</strong>
-    //               </div>
-    //             )}
-    //           </div>
-    //         </div>
-    //       ))}
-
-    //       <div className={styles.newtable}>
-    //         <div className={styles["custom-buttondiv"]}>
-    //           <button
-    //             onClick={() => {
-    //               handleNewUpdateData();
-    //             }}
-    //           >
-    //             Update
-    //           </button>
-    //         </div>
-    //         <div className={styles.newtable}>
-    //           <table>
-    //             <thead>
-    //               <tr>
-    //                 <th>Client Id</th>
-    //                 <th>Shop Name 1</th>
-    //                 <th>Shop Name 2</th>
-    //                 <th>Shop Name 3</th>
-    //                 <th>Client Name</th>
-    //                 <th>Email 1</th>
-    //                 <th>Email 2</th>
-    //                 <th>Email 3</th>
-    //                 <th>Mobile 1</th>
-    //                 <th>Mobile 2</th>
-    //                 <th>Mobile 3</th>
-    //                 <th>Address</th>
-    //                 <th>Pincode</th>
-    //                 <th>District</th>
-    //                 <th>State</th>
-    //                 <th>Country</th>
-    //               </tr>
-    //             </thead>
-    //             <tbody>
-    //               <tr>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.clientId} />
-    //                 </td>
-    //                 <td>
-    //                   <input
-    //                     type="text"
-    //                     readOnly
-    //                     value={newData.opticalName1}
-    //                   />
-    //                 </td>
-    //                 <td>
-    //                   <input
-    //                     type="text"
-    //                     readOnly
-    //                     value={newData.opticalName2}
-    //                   />
-    //                 </td>
-    //                 <td>
-    //                   <input
-    //                     type="text"
-    //                     readOnly
-    //                     value={newData.opticalName3}
-    //                   />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.clientName} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.email1} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.email2} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.email3} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.mobile1} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.mobile2} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.mobile3} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.address} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.pincode} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.district} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.state} />
-    //                 </td>
-    //                 <td>
-    //                   <input type="text" readOnly value={newData.country} />
-    //                 </td>
-    //               </tr>
-    //               ,
-    //             </tbody>
-    //           </table>
-    //         </div>
-    //       </div>
-    //     </div>
-    //   )}
-
-    //   {/* ==================== */}
-    //   {!isLoading && isMigrate && duplicateCheckerThreeDB.totalCount === 0 && (
-    //     <span style={{ textAlign: "center", width: "100%" }}>
-    //       <h1 style={{ textAlign: "center" }}>No Duplicate Match Found</h1>
-    //     </span>
-    //   )}
-    //   {!isLoading && isDuplicate && duplicateRecord.arr?.length === 0 && (
-    //     <span style={{ textAlign: "center", width: "100%" }}>
-    //       <h1 style={{ textAlign: "center" }}>No Duplicate Match Found</h1>
-    //     </span>
-    //   )}
-    //   {!isLoading &&
-    //     isSearchDuplicate &&
-    //     searchDuplicateRecord.result?.length === 0 && (
-    //       <span style={{ textAlign: "center", width: "100%" }}>
-    //         <h1 style={{ textAlign: "center" }}>No Duplicate Search Found</h1>
-    //       </span>
-    //     )}
-    //   {!isLoading && excelData?.length > 0 && (
-    //     <div className={styles.tablediv}>
-    //       <div className={styles["tablediv-header"]}>
-    //         <h2>Excel Record Sheet</h2>
-    //       </div>
-    //       <div className={styles["tablediv-subheader"]}>
-    //         <h2 style={{ color: "red" }}>View Mode Only</h2>
-    //         <h2>Total Record Found : {excelData?.length}</h2>
-    //         <h2>Record Done : {totalDone}</h2>
-    //         <h2>DumpBy:{DumpBy}</h2>
-    //         <h2>Excel-Id:{DumpId}</h2>
-    //         <button
-    //           className={styles.custombtn}
-    //           onClick={() => {
-    //             setExcelData([]);
-    //             setSelectedClients([]);
-    //           }}
-    //         >
-    //           Close
-    //         </button>
-    //       </div>
-    //       <div className={styles.tables}>
-    //         <table>
-    //           <thead>
-    //             <tr>
-    //               <th>
-    //                 <span id={styles.selectAll}>
-    //                   <input
-    //                     type="checkbox"
-    //                     className={styles["checkbox-input-table"]}
-    //                     checked={
-    //                       selectedClients?.length === excelData?.length &&
-    //                       excelData?.length > 0
-    //                     }
-    //                     onChange={handleViewExcelSelectAll}
-    //                   />
-    //                   Select All ({selectedClients.length})
-    //                 </span>
-    //               </th>
-    //               <th>SrNo</th>
-    //               <th>Client Id</th>
-    //               <th>Shop Name</th>
-    //               <th>Client Name</th>
-    //               <th>Email 1</th>
-    //               <th>Email 2</th>
-    //               <th>Address</th>
-    //               <th>Pincode</th>
-    //               <th>District</th>
-    //               <th>State</th>
-    //               <th>Mobile 1</th>
-    //               <th>Mobile 2</th>
-    //               <th>Mobile 3</th>
-    //               <th>FollowUp</th>
-    //             </tr>
-    //           </thead>
-    //           <tbody>
-    //             {(excelData || []).map((item, idx) => [
-    //               <tr
-    //                 style={{
-    //                   backgroundColor: trueUserSetter.some(
-    //                     (ids) =>
-    //                       ids.id === item.client_id && ids.setter === true
-    //                   )
-    //                     ? "orange"
-    //                     : trueClientSetter.some(
-    //                         (ids) =>
-    //                           ids.id === item.client_id && ids.setter === true
-    //                       )
-    //                     ? "lightgreen"
-    //                     : "",
-    //                 }}
-    //                 onClick={() => {
-    //                   handleCheckboxChange(item.client_id);
-    //                 }}
-    //               >
-    //                 <td>
-    //                   <input
-    //                     type="checkbox"
-    //                     className={styles["checkbox-input-table"]}
-    //                     checked={selectedClients.includes(item.client_id)}
-    //                     onChange={() => {
-    //                       handleCheckboxChange(item.client_id);
-    //                     }}
-    //                   />
-    //                 </td>
-    //                 <td>{idx + 1}</td>
-    //                 <td>{item.client_id}</td>
-    //                 <td>{item.optical_name1_db}</td>
-    //                 <td>{item.client_name_db}</td>
-    //                 <td>{item.email_1_db}</td>
-    //                 <td>{item.email_2_db}</td>
-    //                 <td>{item.address_1_db}</td>
-    //                 <td>{item.pincode_db}</td>
-    //                 <td>{item.district_db}</td>
-    //                 <td>{item.state_db}</td>
-    //                 <td>{item.mobile_1_db}</td>
-    //                 <td>{item.mobile_2_db}</td>
-    //                 <td>{item.mobile_3_db}</td>
-    //                 <td>{item.Followup}</td>
-    //               </tr>,
-    //             ])}
-    //           </tbody>
-    //         </table>
-    //       </div>
-    //       <div className={styles.pagebtn}>
-    //         <button
-    //           disabled={page === 1}
-    //           onClick={() => {
-    //             handleSearchData(page - 1);
-    //           }}
-    //         >
-    //           Prev
-    //         </button>
-    //         <span>
-    //           {" "}
-    //           {page} of {totalPageSize}
-    //         </span>
-    //         <button
-    //           disabled={page === totalPageSize}
-    //           onClick={() => {
-    //             handleSearchData(page + 1);
-    //           }}
-    //         >
-    //           Next
-    //         </button>
-    //       </div>
-    //       <div className={styles.colorindicator}>
-    //         <p>
-    //           <span style={{ background: "orange" }}></span> User Client{" "}
-    //         </p>
-    //         <p>
-    //           <span style={{ background: "lightgreen" }}></span> Client Client{" "}
-    //         </p>
-    //         <p>
-    //           <span style={{ background: "" }}></span> Raw Client{" "}
-    //         </p>
-    //       </div>
-    //     </div>
-    //   )}
-    // </div>
+ 
   );
 };
 

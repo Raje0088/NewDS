@@ -16,27 +16,20 @@ import AssignWork from "../../AssignWork";
 import CreateTaskForm from "../../CreateTaskForm";
 import UserConfiguration from "../../UserConfiguration";
 import MasterDatabase from "../../MasterDatabase";
+import ReportDashboard from "../../Reports/ReportDashboard";
+import { RequestModalContext } from "../../../context-api/GlobalModalContext";
 
 const SuperAdminDashboard = () => {
-  const { userLoginId ,userPermissions} = useContext(AuthContext);
-  // const [userLoginId,setUserLoginId] = useState("SA")
+  const { userLoginId } = useContext(AuthContext);
   const navigate = useNavigate();
 
   const fileRef = useRef(null);
-  const [stateList, setStateList] = useState([]);
-  const [districtList, setDistrictList] = useState([]);
   const [selectRawFile, setSelectRawFile] = useState(null);
   const [importButtonRawDB, setImportButtonRawDB] = useState(false);
   const [portalMsg, setPortalMsg] = useState("");
   const [portalMsg2, setPortalMsg2] = useState("");
   const [portalType, setPortalType] = useState("");
-  const [filteredBy, setFilteredBy] = useState({
-    member: "",
-    state: "",
-    district: "",
-    businessName: "",
-    mobile: "",
-  });
+
   const [isUploading, setIsUploading] = useState(false);
   const [uploadProgress, setUploadProgess] = useState(0);
   const [statusMessage, setStatusMessage] = useState("");
@@ -44,108 +37,45 @@ const SuperAdminDashboard = () => {
   const [isAssignTask, setIsAssignTask] = useState(false);
   const [isRemainder, setIsRemainder] = useState(false);
   const [isReport, setIsReport] = useState(false);
-  const [remainder, setRemainder] = useState([]);
-  const [remainderTotalCount, setRemainderTotalCount] = useState(0);
   const [buttonTranverseId, setButtonTranverseId] = useState(null);
-  const [selectedClients, setSelectedClients] = useState([]);
-  // const [buttonTranverseId, setButtonTranverseId] = useState(null);
   const [toggleMenu, setToggleMenu] = useState(false);
+  const [reminder,setReminder] =useState({
+    totalCount:0,
+    reminderList:[],
+    dateFrom:"",
+    dateTo:"",
+    remStatus:"",
+    action:"",
+  })
 
   const fetchRemainder = async () => {
     try {
-      const result = await axios.get(`${base_url}/remainders/remainder`);
-      console.log("result", result.data.result);
-      setRemainder(result.data.result);
-      setRemainderTotalCount(result.data.result.length);
+      const result = await axios.get(`${base_url}/remainders/remainder`, {
+        params: { userId: userLoginId.userId, roleType: userLoginId.roleType },
+      });
+      console.log("remainder", result.data.result);
+      setReminder((p)=>({
+        ...p,
+        reminderList:result.data.result,
+        totalCount:result.data.result.length
+      }))
     } catch (err) {
       console.log("internal error", err);
     }
   };
-  
+
   useEffect(() => {
     fetchRemainder();
   }, []);
 
-  // useEffect(() => {
-  //   socket.on("connect", () => {
-  //     console.log("✅ Socket connected:", socket.id);
-
-  //     socket.emit("joinRoom", userLoginId);
-  //     console.log("✅ joinRoom emitted with:", userLoginId);
-  //   });
-
-  //   socket.on("assignTask", (data) => {
-  //     console.log("🔥 Received taskAssigned:", data);
-  //     setTaskList((prev) => ({ ...prev, ...data }));
-  //     alert(data.message);
-  //   });
-
-  //   socket.on("remainder", (data) => {
-  //     console.log("data", data.length);
-  //     setRemainderTotalCount(data.length);
-  //     setRemainder(data);
-  //   });
-
-  //   return () => {
-  //     socket.off("assignTask");
-  //     socket.off("connect");
-  //   };
-  // }, []);
-
-  //fetching members
-
-  // const goToClientPage = () => {
-  //   const userId = "SA";
-  //   navigate("/client-page", { state: { userId } });
-  // };
   const goToSearchPage = () => {
     navigate("/search-client");
   };
+  const goToReportPage = () => {
+    navigate("/report");
+  };
 
-  // const handleChange = (e, name) => {
-  //   console.log("heelo", name, e.target.value);
-  //   setFilteredBy((prev) => ({
-  //     ...prev,
-  //     [name]: e.target.value,
-  //   }));
-  // };
-
-  // const assignTaskTo = async () => {
-  //   try {
-  //     const result = await axios.post(
-  //       `${base_url}/task/task-assign`,
-  //       {
-  //         assignBy: userLoginId,
-  //         assignTo: filteredBy.member,
-  //       },
-  //       {
-  //         params: {
-  //           state: filteredBy.state || undefined,
-  //           district: filteredBy.district || undefined,
-  //           businessName: filteredBy.businessName.trim() || undefined,
-  //           mobile: filteredBy.mobile || undefined,
-  //         },
-  //       }
-  //     );
-  //     console.log(
-  //       `task is assigned to ${filteredBy.member} sucessfully`,
-  //       result
-  //     );
-  //   } catch (err) {
-  //     console.log("internal error", err.response?.data?.message);
-  //     if (err.response?.data?.message === "No matching raw data found") {
-  //       alert(err.response?.data?.message);
-  //     }
-  //   }
-  // };
-
-  // const handleViewExcel = async()=>{
-  //   try{
-  //     const result = await axios.post("")
-  //   }
-  // }
-
-  const handleImportFile = async () => {
+  const handleImportFile = async () => { 
     if (!selectRawFile) {
       setPortalMsg("Please select a file first");
       setPortalType("error");
@@ -158,7 +88,7 @@ const SuperAdminDashboard = () => {
     setStatusMessage("Uploading file...");
     setUploadProgess(0);
     setImportButtonRawDB(true);
-     console.log("setSelectRawFile", selectRawFile?.name);
+    console.log("setSelectRawFile", selectRawFile?.name);
     try {
       // STEP 1: Upload the file
       const uploadRes = await axios.post(
@@ -168,7 +98,7 @@ const SuperAdminDashboard = () => {
           headers: {
             "Content-Type": "multipart/form-data",
           },
-        }
+        },
       );
 
       const filename = uploadRes.data.filename;
@@ -176,7 +106,7 @@ const SuperAdminDashboard = () => {
 
       // ✅ STEP 2: Use full backend URL for EventSource
       const eventSource = new EventSource(
-        `${base_url}/raw-data/stream-insert/${filename}?userId=${userLoginId}&originalName=${encodeURIComponent(selectRawFile?.name)}`
+        `${base_url}/raw-data/stream-insert/${filename}?userId=${userLoginId?.userId}&originalName=${encodeURIComponent(selectRawFile?.name)}`,
       );
 
       eventSource.addEventListener("progress", (event) => {
@@ -227,7 +157,7 @@ const SuperAdminDashboard = () => {
   };
 
   // console.log("import", importButtonRawDB);
- 
+
   const goToExcelView = () => {
     navigate("/view-excel");
   };
@@ -258,7 +188,7 @@ const SuperAdminDashboard = () => {
           />
         </div>
         <header className={styles.header}>
-          <h3>Dashboard For {userPermissions.userName}</h3>
+          <h3>Dashboard For {userLoginId?.userName}</h3>
         </header>
         <div className={styles["box-div"]}>
           <div className={`${styles.box1} ${toggleMenu ? styles.open : ""}`}>
@@ -290,8 +220,8 @@ const SuperAdminDashboard = () => {
             >
               Assign Task
             </button>
-            <button 
-                          style={{
+            <button
+              style={{
                 backgroundColor:
                   isReport === true && buttonTranverseId === "MasterData"
                     ? "hsl(241, 100%, 81%)"
@@ -301,7 +231,9 @@ const SuperAdminDashboard = () => {
                 setIsReport((prev) => !prev);
                 setButtonTranverseId("MasterData");
               }}
-            >Master Data</button>
+            >
+              Master Data
+            </button>
             <button
               style={{
                 backgroundColor:
@@ -310,7 +242,7 @@ const SuperAdminDashboard = () => {
                     : "",
               }}
               onClick={() => {
-                setIsReport((prev) => !prev);
+                goToReportPage();
                 setButtonTranverseId("Report");
               }}
             >
@@ -330,11 +262,11 @@ const SuperAdminDashboard = () => {
                 }}
               >
                 Reminder
-                {remainderTotalCount > 0 && (
+                {/* {remainderTotalCount > 0 && (
                   <span className={styles["notification-icon"]}>
                     {remainderTotalCount}
                   </span>
-                )}
+                )} */}
               </button>
               <button
                 onClick={() => {
@@ -342,6 +274,34 @@ const SuperAdminDashboard = () => {
                 }}
               >
                 Backup
+              </button>
+              <button
+                style={{
+                  backgroundColor:
+                    buttonTranverseId === "UserConfiguration"
+                      ? "hsl(241, 100%, 81%)"
+                      : "",
+                }}
+                onClick={() => {
+                  setIsImport((prev) => !prev);
+                  setButtonTranverseId("UserConfiguration");
+                }}
+              >
+                User Configuration
+              </button>
+              <button
+                style={{
+                  backgroundColor:
+                    buttonTranverseId === "View Excel"
+                      ? "hsl(241, 100%, 81%)"
+                      : "",
+                }}
+                onClick={() => {
+                  goToExcelView();
+                  setButtonTranverseId("View Excel");
+                }}
+              >
+                View Excel
               </button>
             </div>
           </div>
@@ -422,8 +382,8 @@ const SuperAdminDashboard = () => {
             {buttonTranverseId === "Remainder" && (
               <div className={styles.remainderdiv}>
                 <Remainder
-                  remainder={remainder}
-                  setRemainder={setRemainder}
+                  remainder={reminder}
+                  setRemainder={setReminder}
                   refreshRemainder={fetchRemainder}
                 />
               </div>
@@ -434,22 +394,17 @@ const SuperAdminDashboard = () => {
                 <UserConfiguration />
               </div>
             )}
+            {/* ===========================Report=============================== */}
             {buttonTranverseId === "Report" && (
               <div className={styles["generate-report-div"]}>
                 <div className={styles.btndiv}>
-                  {/* <button>Hot</button>
-                  <button></button>
-                  <button>Hot</button>
-                  <button>Hot</button> */}
-                  <h2>Work in Progress...</h2>
+                  <ReportDashboard />
                 </div>
               </div>
             )}
-            {buttonTranverseId === "MasterData" && (
-              <MasterDatabase />
-            )}
+            {buttonTranverseId === "MasterData" && <MasterDatabase />}
           </div>
-          <div className={`${styles.box2} ${toggleMenu ? styles.open : ""}`}>
+          {/* <div className={`${styles.box2} ${toggleMenu ? styles.open : ""}`}>
             <button
               style={{
                 backgroundColor:
@@ -482,7 +437,9 @@ const SuperAdminDashboard = () => {
             <button
               style={{
                 backgroundColor:
-                  buttonTranverseId === "UserConfiguration" ? "hsl(241, 100%, 81%)" : "",
+                  buttonTranverseId === "UserConfiguration"
+                    ? "hsl(241, 100%, 81%)"
+                    : "",
               }}
               onClick={() => {
                 setIsImport((prev) => !prev);
@@ -511,7 +468,7 @@ const SuperAdminDashboard = () => {
             >
               View Excel
             </button>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

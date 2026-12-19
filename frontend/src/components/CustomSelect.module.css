@@ -25,8 +25,14 @@
   min-width: 0;
   display: flex;
 }
-.checkboxdiv{
-  display: flex
+.checkboxdiv {
+  display: flex;
+}
+.selectallCheckboxdiv {
+  display: flex;
+  padding: 5px 10px;
+  gap: 8px;
+  font-size: 13px;
 }
 .dropdown-icon {
   width: 25px;
@@ -63,5 +69,3 @@
 .dropdown-content input[type="checkbox"] {
   margin-right: 8px;
 }
-
-

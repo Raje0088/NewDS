@@ -1,0 +1,7550 @@
+[{
+  "_id": {
+    "$oid": "6990b3cff5dfe20b67ad3a08"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "KUMURAM BHEEM ASIFABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3d1f5dfe20b67ad3a40"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "MANCHERIAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3d5f5dfe20b67ad3a81"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "HANUMAKONDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3d6f5dfe20b67ad3a95"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "Jagitial",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3d7f5dfe20b67ad3aa0"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "RAJANNA SIRCILLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3d8f5dfe20b67ad3abd"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "JANGOAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3daf5dfe20b67ad3aec"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "SIDDIPET",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3e3f5dfe20b67ad3ba2"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "WARANGAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3e4f5dfe20b67ad3bb6"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "JAYASHANKAR BHUPALAPALLY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3e6f5dfe20b67ad3bdc"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "KARIMNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3e7f5dfe20b67ad3bf9"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "Mulugu",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b3f0f5dfe20b67ad3ca6"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "MEDAK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b403f5dfe20b67ad3e3d"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "MAHABUBABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b405f5dfe20b67ad3e75"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "KAMAREDDY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b409f5dfe20b67ad3ebf"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "PEDDAPALLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b40bf5dfe20b67ad3edc"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "SANGAREDDY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b412f5dfe20b67ad3f9b"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "WANAPARTHY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b413f5dfe20b67ad3faf"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "JOGULAMBA GADWAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b413f5dfe20b67ad3fc3"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "MAHABUBNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b41bf5dfe20b67ad4067"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "Narayanpet",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b420f5dfe20b67ad40b1"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "VIKARABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b447f5dfe20b67ad4459"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "YADADRI BHUVANAGIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b451f5dfe20b67ad4560"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "NALGONDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b461f5dfe20b67ad46dc"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "NIZAMABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4a0f5dfe20b67ad4d05"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "SURYAPET",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4aff5dfe20b67ad4e7a"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Eluru",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4baf5dfe20b67ad4f66"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Anakapalli",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4bcf5dfe20b67ad4f95"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "VISAKHAPATANAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4bdf5dfe20b67ad4fb2"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Alluri Sitharama Raju",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4c8f5dfe20b67ad5071"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Kakinada",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4d2f5dfe20b67ad5154"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "EAST GODAVARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4def5dfe20b67ad5264"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Parvathipuram Manyam",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4e0f5dfe20b67ad5293"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "VIZIANAGARAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b4ecf5dfe20b67ad53c7"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "SRIKAKULAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b500f5dfe20b67ad55c1"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Konaseema",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b78a101606d0abb8dd94"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "DIBRUGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b799101606d0abb8defe"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "LAKHIMPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b79c101606d0abb8df36"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "DHEMAJI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7a8101606d0abb8e08e"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "WEST KARBI ANGLONG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7a8101606d0abb8e099"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "KARBI ANGLONG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7ad101606d0abb8e12b"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "HOJAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7b0101606d0abb8e16c"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "NAGAON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7b2101606d0abb8e19b"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "MARIGAON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7b8101606d0abb8e23f"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "KAMRUP METRO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7c2101606d0abb8e32b"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "BHADRADRI KOTHAGUDEM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7c3101606d0abb8e348"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "KHAMMAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7ce101606d0abb8e47c"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "KRISHNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7d6101606d0abb8e544"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "PRAKASAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7d9101606d0abb8e58e"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Palnadu",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7e0101606d0abb8e63b"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "GUNTUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b7f6101606d0abb8e884"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "SPSR NELLORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b80c101606d0abb8ead8"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Bapatla",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b82b101606d0abb8ee28"
+  },
+  "stateId_db": {
+    "$oid": "6990b82b101606d0abb8ee25"
+  },
+  "districtName_db": "NA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b82e101606d0abb8ee84"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "WEST GODAVARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b84d101606d0abb8f1ef"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "NTR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b884101606d0abb8f7c0"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "GAYA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b886101606d0abb8f7f8"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "JEHANABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b888101606d0abb8f839"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "ARWAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b893101606d0abb8f95b"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "JAMUI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b89f101606d0abb8fa8f"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SHEIKHPURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8a1101606d0abb8fab5"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "LAKHISARAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8a2101606d0abb8fac9"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "MUNGER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8ad101606d0abb8fbf4"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "NALANDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8b6101606d0abb8fcd7"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "PATNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8be101606d0abb8fd9f"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "NAWADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8ef101606d0abb902e5"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "ROHTAS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b8f0101606d0abb90302"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "KAIMUR (BHABUA)",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b903101606d0abb90517"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "MUZAFFARPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b904101606d0abb9052b"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "VAISHALI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b90e101606d0abb90644"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SAMASTIPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b913101606d0abb906ea"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "RAIPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b91b101606d0abb907bb"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "DANTEWADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b91e101606d0abb90817"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BIJAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b927101606d0abb908f1"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "KONDAGAON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b931101606d0abb90a0a"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "SUKMA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b93f101606d0abb90bbc"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "KURNOOL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b940101606d0abb90be2"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Nandyal",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b95b101606d0abb90f20"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Y.S.R.",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b96d101606d0abb91147"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Tirupati",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b96d101606d0abb91152"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Annamayya",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b970101606d0abb91193"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "CHITTOOR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b9ec101606d0abb91f60"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "SONITPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b9ec101606d0abb91f6b"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "BEGUSARAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990b9ee101606d0abb91fa3"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "KHAGARIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba07101606d0abb921dc"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "DARBHANGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba0c101606d0abb92265"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "MADHUBANI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba1e101606d0abb92454"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "PURBI CHAMPARAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba45101606d0abb928a0"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SUPAUL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba5f101606d0abb92b43"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SHEOHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba65101606d0abb92c02"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SITAMARHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba6e101606d0abb92cf7"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "KATIHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba70101606d0abb92d2f"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "KISHANGANJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba80101606d0abb92ee1"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "ARARIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba81101606d0abb92f07"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "PURNIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba96101606d0abb93113"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SAHARSA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990ba97101606d0abb93127"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "MADHEPURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bacf101606d0abb9371a"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SARAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bafa101606d0abb93b30"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "GOPALGANJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb0a101606d0abb93ca3"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "SIWAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb1e101606d0abb93e9b"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "PASHCHIM CHAMPARAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb2f101606d0abb94068"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "AURANGABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb4f101606d0abb94338"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "BANKA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb61101606d0abb944cf"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "BHAGALPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb76101606d0abb946c9"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "BHOJPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb8a101606d0abb9489f"
+  },
+  "stateId_db": {
+    "$oid": "6990b884101606d0abb8f7bd"
+  },
+  "districtName_db": "BUXAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb98101606d0abb94a00"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "RANGA REDDY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bb9a101606d0abb94a41"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "NAGARKURNOOL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bbc9101606d0abb94eb1"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "HYDERABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bbcc101606d0abb94ef2"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "MEDCHAL MALKAJGIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bbdc101606d0abb95089"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "ANANTAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bc3c101606d0abb9592d"
+  },
+  "stateId_db": {
+    "$oid": "6990b4aff5dfe20b67ad4e77"
+  },
+  "districtName_db": "Sri Sathya Sai",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bc84101606d0abb95edf"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "GOLAGHAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bc8e101606d0abb95fa7"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "JORHAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bc91101606d0abb95fe8"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "MAJULI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bca4101606d0abb9615b"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "SIVASAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bca5101606d0abb9616f"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "CHARAIDEO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcb7101606d0abb962f4"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "TINSUKIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcc0101606d0abb963a1"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "BONGAIGAON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcc3101606d0abb963d0"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "DHUBRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcc5101606d0abb96411"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "CHIRANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcca101606d0abb9647f"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "GOALPARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bccb101606d0abb964a5"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "SOUTH SALMARA MANCACHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcd9101606d0abb965be"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "KOKRAJHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bce7101606d0abb966bc"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "KAMRUP",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcf2101606d0abb96784"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "BAKSA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcf8101606d0abb96833"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "RI BHOI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcfa101606d0abb96859"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "Bajali",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bcfa101606d0abb96864"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "BARPETA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd05101606d0abb9697d"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "NALBARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd19101606d0abb96ade"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "KARIMGANJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd1a101606d0abb96afb"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "CACHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd1d101606d0abb96b33"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "HAILAKANDI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd33101606d0abb96cd3"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "DIMA HASAO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd45101606d0abb96e58"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "DARRANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd47101606d0abb96e75"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "UDALGURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd54101606d0abb96f8e"
+  },
+  "stateId_db": {
+    "$oid": "6990b78a101606d0abb8dd91"
+  },
+  "districtName_db": "Biswanath",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd64101606d0abb970cb"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "Nirmal",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd65101606d0abb970df"
+  },
+  "stateId_db": {
+    "$oid": "6990b3cff5dfe20b67ad3a05"
+  },
+  "districtName_db": "ADILABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd8d101606d0abb97426"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "GIRIDIH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd8f101606d0abb9745e"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "HAZARIBAGH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd94101606d0abb974c3"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "CHATRA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bd9d101606d0abb9758b"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "KODERMA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bda7101606d0abb9766e"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "BOKARO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bdb3101606d0abb97751"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "RAMGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bdbd101606d0abb97810"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "LATEHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bdc0101606d0abb9785a"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "GARHWA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bdc3101606d0abb9789b"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "PALAMU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bddf101606d0abb97a8c"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "RANCHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be0b101606d0abb97dc1"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "KHUNTI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be0d101606d0abb97de7"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "GUMLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be11101606d0abb97e31"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "WEST SINGHBHUM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be21101606d0abb97f89"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "SIMDEGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be25101606d0abb97fca"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "LOHARDAGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be53101606d0abb98369"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "GODDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be54101606d0abb98386"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "DEOGHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be57101606d0abb983c7"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "DUMKA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be5a101606d0abb98408"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "JAMTARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be76101606d0abb9862f"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "PAKUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990be78101606d0abb9865e"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "SAHEBGANJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bea4101606d0abb98a33"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "SARAIKELA KHARSAWAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bebb101606d0abb98c2d"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "EAST SINGHBUM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bed6101606d0abb98e56"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "BENGALURU RURAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bed6101606d0abb98e6a"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "BENGALURU URBAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6990bed9101606d0abb98ea2"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "RAMANAGARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914e63ff8ae1fefb9394a4"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "BAGALKOT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914e77ff8ae1fefb9396ff"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "BELAGAVI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914e89ff8ae1fefb939914"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "BALLARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914e8cff8ae1fefb939967"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "VIJAYNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914ea9ff8ae1fefb939c6f"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "BIDAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914ebbff8ae1fefb939e60"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "VIJAYAPURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914edcff8ae1fefb93a208"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "DHARWAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914ee4ff8ae1fefb93a2f4"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "GADAG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914eecff8ae1fefb93a3e7"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "KOPPAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f00ff8ae1fefb93a625"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "KALABURAGI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f0fff8ae1fefb93a7ba"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BASTAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f15ff8ae1fefb93a879"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "KANKER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f2aff8ae1fefb93aa8c"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "NARAYANPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f46ff8ae1fefb93ad94"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "JANJGIR-CHAMPA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f48ff8ae1fefb93adc3"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BILASPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f4aff8ae1fefb93ae04"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "MUNGELI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f50ff8ae1fefb93aeba"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "RAJNANDGAON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f51ff8ae1fefb93aed7"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "KORBA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f53ff8ae1fefb93af18"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "Gaurella Pendra Marwahi",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f6cff8ae1fefb93b1c6"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "DURG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f6dff8ae1fefb93b1e3"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BALOD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f70ff8ae1fefb93b22d"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BEMETARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f8bff8ae1fefb93b535"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "KABIRDHAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f9dff8ae1fefb93b72d"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "KOREA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f9eff8ae1fefb93b74a"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BALRAMPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914f9fff8ae1fefb93b767"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "SURGUJA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fa0ff8ae1fefb93b784"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "SURAJPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fb0ff8ae1fefb93b958"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "RAIGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fb3ff8ae1fefb93b9a2"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "JASHPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fceff8ae1fefb93bc9a"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "MANDI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fd9ff8ae1fefb93bdce"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "SHIMLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fdbff8ae1fefb93bdf4"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "KULLU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fddff8ae1fefb93be3e"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "KINNAUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914fe2ff8ae1fefb93bec7"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "LAHUL AND SPITI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69914ff8ff8ae1fefb93c112"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "SIRMAUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915002ff8ae1fefb93c234"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "SOLAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991500eff8ae1fefb93c37a"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "UNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915012ff8ae1fefb93c3d6"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "KANGRA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991501aff8ae1fefb93c497"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "BARAMULLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991501aff8ae1fefb93c4ab"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "BANDIPORA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991501cff8ae1fefb93c4d1"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "KUPWARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991502bff8ae1fefb93c65f"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "JAMMU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991502cff8ae1fefb93c68e"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "SAMBA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915030ff8ae1fefb93c6f3"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "UDHAMPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915036ff8ae1fefb93c7a0"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "KATHUA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991503fff8ae1fefb93c8a0"
+  },
+  "stateId_db": {
+    "$oid": "6991503fff8ae1fefb93c89d"
+  },
+  "districtName_db": "LEH LADAKH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915040ff8ae1fefb93c8ab"
+  },
+  "stateId_db": {
+    "$oid": "6991503fff8ae1fefb93c89d"
+  },
+  "districtName_db": "KARGIL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915045ff8ae1fefb93c934"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "RAJOURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915047ff8ae1fefb93c97e"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "POONCH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915051ff8ae1fefb93ca97"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "ANANTNAG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915052ff8ae1fefb93cab4"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "PULWAMA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915054ff8ae1fefb93cae3"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "SHOPIAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915054ff8ae1fefb93caf7"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "KULGAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915061ff8ae1fefb93cc4f"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "Budgam",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915062ff8ae1fefb93cc7e"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "SRINAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915064ff8ae1fefb93ccad"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "GANDERBAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991506aff8ae1fefb93cd51"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "REASI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991506bff8ae1fefb93cd77"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "RAMBAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991506bff8ae1fefb93cd8b"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "DODA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915071ff8ae1fefb93ce2f"
+  },
+  "stateId_db": {
+    "$oid": "6991501aff8ae1fefb93c494"
+  },
+  "districtName_db": "KISHTWAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915083ff8ae1fefb93d00e"
+  },
+  "stateId_db": {
+    "$oid": "6990bd8c101606d0abb97423"
+  },
+  "districtName_db": "DHANBAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991509aff8ae1fefb93d2bc"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "AMRELI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991509cff8ae1fefb93d2fd"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "BHAVNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150a0ff8ae1fefb93d362"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "BOTAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150b1ff8ae1fefb93d55a"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "RAJKOT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150bdff8ae1fefb93d6a9"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "JAMNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150bfff8ae1fefb93d6f1"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "JUNAGADH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150c1ff8ae1fefb93d720"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "MORBI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150c3ff8ae1fefb93d74f"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "DEVBHUMI DWARKA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150d6ff8ae1fefb93d964"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "GIR SOMNATH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699150efff8ae1fefb93dc24"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "KACHCHH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991510fff8ae1fefb93dfbc"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "PORBANDAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915125ff8ae1fefb93e229"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "SURENDRANAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915133ff8ae1fefb93e3c9"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "ANAND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915134ff8ae1fefb93e3ef"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "Mahisagar",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915135ff8ae1fefb93e40c"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "KHEDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991513aff8ae1fefb93e4a7"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "DANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991513bff8ae1fefb93e4bb"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "SURAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991513bff8ae1fefb93e4cf"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "TAPI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915152ff8ae1fefb93e759"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "NARMADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915154ff8ae1fefb93e788"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "BHARUCH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915156ff8ae1fefb93e7b7"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "VADODARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991515dff8ae1fefb93e88f"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "YADGIR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991516dff8ae1fefb93ea4a"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "HAVERI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991517aff8ae1fefb93ebc6"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "DAVANGERE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991517bff8ae1fefb93ebd1"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "UTTARA KANNADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915187ff8ae1fefb93ed32"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "RAICHUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699151a5ff8ae1fefb93f043"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "CHIKKAMAGALURU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699151b6ff8ae1fefb93f220"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "CHITRADURGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699151ccff8ae1fefb93f48d"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "HASSAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699151e2ff8ae1fefb93f703"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "KODAGU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699151ecff8ae1fefb93f82e"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "CHIKKABALLAPURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699151f5ff8ae1fefb93f933"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "KOLAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915203ff8ae1fefb93faaf"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "MANDYA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991523dff8ae1fefb94011e"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "NAVSARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991524aff8ae1fefb94029a"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "DOHAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991524bff8ae1fefb9402b7"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "PANCH MAHALS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991527aff8ae1fefb940806"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "CHHOTAUDEPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915297ff8ae1fefb940b83"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "VALSAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991529cff8ae1fefb940c0e"
+  },
+  "stateId_db": {
+    "$oid": "6991529cff8ae1fefb940c0b"
+  },
+  "districtName_db": "DAMAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152a0ff8ae1fefb940c85"
+  },
+  "stateId_db": {
+    "$oid": "6991529cff8ae1fefb940c0b"
+  },
+  "districtName_db": "DADRA AND NAGAR HAVELI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152abff8ae1fefb940ddf"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "AMBALA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152acff8ae1fefb940e05"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "PANCHKULA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152b0ff8ae1fefb940e6a"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "YAMUNANAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152b9ff8ae1fefb940f83"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "CHARKI DADRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152bbff8ae1fefb940fc4"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "BHIWANI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152c3ff8ae1fefb9410c2"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "FARIDABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152c4ff8ae1fefb9410cd"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "PALWAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152cbff8ae1fefb9411b0"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "MAHASAMUND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152ceff8ae1fefb941203"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "BALODA BAZAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152cfff8ae1fefb941220"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "DHAMTARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152d2ff8ae1fefb941273"
+  },
+  "stateId_db": {
+    "$oid": "6990b913101606d0abb906e7"
+  },
+  "districtName_db": "GARIYABAND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f2ff8ae1fefb94160d"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "NORTH EAST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f3ff8ae1fefb941621"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "NORTH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f4ff8ae1fefb94163e"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "NORTH WEST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f6ff8ae1fefb941676"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "SOUTH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f6ff8ae1fefb94168a"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "NEW DELHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f7ff8ae1fefb9416a7"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "WEST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152f9ff8ae1fefb9416cd"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "SOUTH WEST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152fbff8ae1fefb941705"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "AHMADABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699152fdff8ae1fefb941746"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "BANAS KANTHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915315ff8ae1fefb941a16"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "MAHESANA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915322ff8ae1fefb941b92"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "GANDHINAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991533eff8ae1fefb941e9a"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "PATAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991534fff8ae1fefb94209d"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "SABAR KANTHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915350ff8ae1fefb9420b1"
+  },
+  "stateId_db": {
+    "$oid": "6991509aff8ae1fefb93d2b9"
+  },
+  "districtName_db": "ARVALLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991537eff8ae1fefb942624"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "GURUGRAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991537fff8ae1fefb942653"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "NUH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915381ff8ae1fefb942682"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "REWARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915385ff8ae1fefb94270b"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "MAHENDRAGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915392ff8ae1fefb942899"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "FATEHABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915392ff8ae1fefb9428a4"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "HISAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153a8ff8ae1fefb942b0a"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "SIRSA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153b1ff8ae1fefb942c11"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "JIND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153b9ff8ae1fefb942cfd"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "KARNAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153c2ff8ae1fefb942dfb"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "PANIPAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153c6ff8ae1fefb942e60"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "KURUKSHETRA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153c7ff8ae1fefb942e7d"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "KAITHAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153d3ff8ae1fefb942fcc"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "JHAJJAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153d4ff8ae1fefb942ffb"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "ROHTAK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153e1ff8ae1fefb943165"
+  },
+  "stateId_db": {
+    "$oid": "699152abff8ae1fefb940ddc"
+  },
+  "districtName_db": "SONIPAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699153eaff8ae1fefb94325a"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "CHAMBA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991541aff8ae1fefb943799"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "HAMIRPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991541fff8ae1fefb94382b"
+  },
+  "stateId_db": {
+    "$oid": "69914fceff8ae1fefb93bc97"
+  },
+  "districtName_db": "BILASPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915441ff8ae1fefb943be9"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "KOLHAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915445ff8ae1fefb943c60"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "RATNAGIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991546dff8ae1fefb9440eb"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "SANGLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915482ff8ae1fefb944336"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "SINDHUDURG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915494ff8ae1fefb944527"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "RAIGAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154adff8ae1fefb9447bf"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "THANE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154b7ff8ae1fefb9448cf"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "PALGHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154c5ff8ae1fefb944a64"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "AKOLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154caff8ae1fefb944aff"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "WASHIM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154d6ff8ae1fefb944c45"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "WARDHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154d9ff8ae1fefb944c86"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "CHANDRAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154deff8ae1fefb944d3a"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "AMRAVATI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699154f8ff8ae1fefb94501e"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "BULDHANA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991550cff8ae1fefb945257"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "GADCHIROLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991552cff8ae1fefb9455f6"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "DAKSHINA KANNADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915532ff8ae1fefb9456a3"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "MYSURU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991553fff8ae1fefb945831"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "CHAMARAJANAGARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915552ff8ae1fefb945a2b"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "UDUPI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915564ff8ae1fefb945c40"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "SHIVAMOGGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991557dff8ae1fefb945f07"
+  },
+  "stateId_db": {
+    "$oid": "6990bed6101606d0abb98e53"
+  },
+  "districtName_db": "TUMAKURU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155aaff8ae1fefb946409"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "ALAPPUZHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155afff8ae1fefb94649b"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "ERNAKULAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155bdff8ae1fefb946632"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "KOTTAYAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155c7ff8ae1fefb94675d"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "IDUKKI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155ceff8ae1fefb94681c"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "PATHANAMTHITTA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155d6ff8ae1fefb9468ff"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "THRISSUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699155fdff8ae1fefb946d4b"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "KOLLAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915601ff8ae1fefb946db0"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "NASHIK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915609ff8ae1fefb946ea5"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "NANDED",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915633ff8ae1fefb947362"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "LATUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915641ff8ae1fefb9474e7"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "OSMANABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915650ff8ae1fefb9476b4"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "HINGOLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915653ff8ae1fefb947710"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "JALNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915655ff8ae1fefb947748"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "PARBHANI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991566bff8ae1fefb9479b9"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "KANGPOKPI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991566cff8ae1fefb9479cd"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "CHANDEL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991566eff8ae1fefb947a0e"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "PHERZAWL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991566fff8ae1fefb947a19"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "CHURACHANDPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915671ff8ae1fefb947a5a"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "IMPHAL WEST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915672ff8ae1fefb947a80"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "JIRIBAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915674ff8ae1fefb947ab8"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "THOUBAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915676ff8ae1fefb947ade"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "SENAPATI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915677ff8ae1fefb947afb"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "IMPHAL EAST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915677ff8ae1fefb947b06"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "KAMJONG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991567aff8ae1fefb947b59"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "UKHRUL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915681ff8ae1fefb947c21"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "KAKCHING",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915682ff8ae1fefb947c3e"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "BISHNUPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915684ff8ae1fefb947c76"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "TENGNOUPAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915686ff8ae1fefb947cae"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "NONEY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991568fff8ae1fefb947dd0"
+  },
+  "stateId_db": {
+    "$oid": "6991566bff8ae1fefb9479b6"
+  },
+  "districtName_db": "TAMENGLONG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915697ff8ae1fefb947eac"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "AIZAWL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915698ff8ae1fefb947ed2"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "KOLASIB",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915698ff8ae1fefb947edd"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "LUNGLEI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915699ff8ae1fefb947ee8"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "CHAMPHAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156a0ff8ae1fefb947fb9"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "Hnahthial",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156a1ff8ae1fefb947fd6"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "KHAWZAWL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156a2ff8ae1fefb947ffc"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "LAWNGTLAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156a8ff8ae1fefb9480b2"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "SAITUAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156a9ff8ae1fefb9480c6"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "MAMIT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156acff8ae1fefb948122"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "SAIHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b1ff8ae1fefb9481b4"
+  },
+  "stateId_db": {
+    "$oid": "69915697ff8ae1fefb947ea9"
+  },
+  "districtName_db": "SERCHHIP",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b6ff8ae1fefb948236"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "ZUNHEBOTO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b6ff8ae1fefb948241"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "DIMAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b6ff8ae1fefb94824c"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "WOKHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b7ff8ae1fefb948257"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "MON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b8ff8ae1fefb94827d"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "PHEK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156b8ff8ae1fefb948288"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "MOKOKCHUNG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156baff8ae1fefb9482b7"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "PEREN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156bbff8ae1fefb9482dd"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "KIPHIRE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156bdff8ae1fefb948303"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "KOHIMA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156d6ff8ae1fefb9485d5"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "THIRUVANANTHAPURAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156e8ff8ae1fefb9487d8"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "PALAKKAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156e8ff8ae1fefb9487e3"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "KOZHIKODE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156f1ff8ae1fefb9488ea"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "WAYANAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699156faff8ae1fefb9489fa"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "KANNUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915707ff8ae1fefb948b64"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "KASARAGOD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915713ff8ae1fefb948cc5"
+  },
+  "stateId_db": {
+    "$oid": "699155aaff8ae1fefb946406"
+  },
+  "districtName_db": "MALAPPURAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991574eff8ae1fefb949338"
+  },
+  "stateId_db": {
+    "$oid": "6991574eff8ae1fefb949335"
+  },
+  "districtName_db": "MAHE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915752ff8ae1fefb94939f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "BALAGHAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991576fff8ae1fefb9496ef"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "MANDLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991577dff8ae1fefb949898"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "DINDORI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991578cff8ae1fefb949a51"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SEONI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991579fff8ae1fefb949c7f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "NEEMUCH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991579fff8ae1fefb949c8a"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "BHOPAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157a2ff8ae1fefb949cdd"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "RAISEN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157a5ff8ae1fefb949d4b"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "CHHATARPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157a6ff8ae1fefb949d68"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "PANNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157baff8ae1fefb949fc3"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "TIKAMGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157bfff8ae1fefb94a03a"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "Niwari",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157c5ff8ae1fefb94a102"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "BETUL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157d8ff8ae1fefb94a332"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "CHHINDWARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157edff8ae1fefb94a59f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "HOSHANGABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699157f3ff8ae1fefb94a643"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "HARDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915800ff8ae1fefb94a7cd"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "NARSINGHPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991580aff8ae1fefb94a8f6"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "DEWAS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991580bff8ae1fefb94a925"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "REWA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991581bff8ae1fefb94ab0d"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SATNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991582eff8ae1fefb94ad5f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "DAMOH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915835ff8ae1fefb94ae1e"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "KATNI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991583bff8ae1fefb94aed4"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991584dff8ae1fefb94b0ee"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SHAHDOL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991584eff8ae1fefb94b114"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "UMARIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991584fff8ae1fefb94b143"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "ANUPPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915863ff8ae1fefb94b397"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SIDHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915864ff8ae1fefb94b3b4"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SINGRAULI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915872ff8ae1fefb94b55b"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "KHARGONE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991587eff8ae1fefb94b6b3"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "VIDISHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991588bff8ae1fefb94b838"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "INDORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158a0ff8ae1fefb94baa7"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "DHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158afff8ae1fefb94bc74"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "JABALPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158c4ff8ae1fefb94befe"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "EAST NIMAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158c6ff8ae1fefb94bf3f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "BURHANPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158d4ff8ae1fefb94c0ef"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "BARWANI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158e7ff8ae1fefb94c328"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "MANDSAUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158f9ff8ae1fefb94c534"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "JHABUA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699158f9ff8ae1fefb94c53f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "ALIRAJPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915906ff8ae1fefb94c6a0"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "RATLAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991590fff8ae1fefb94c7b9"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "RAJGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915911ff8ae1fefb94c7f1"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "UJJAIN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915939ff8ae1fefb94cc68"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "NAGPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991593cff8ae1fefb94ccb2"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "BHANDARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915944ff8ae1fefb94cda7"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "GONDIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915977ff8ae1fefb94d3b8"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "YAVATMAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991598bff8ae1fefb94d615"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "AHMEDNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699159a1ff8ae1fefb94d860"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "SOLAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699159b3ff8ae1fefb94da4f"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "PUNE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699159d6ff8ae1fefb94de51"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "SATARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a12ff8ae1fefb94e535"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "AURANGABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a1cff8ae1fefb94e64e"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "JALGAON",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a2aff8ae1fefb94e7ec"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "BEED",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a4bff8ae1fefb94ebc6"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "NANDURBAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a4cff8ae1fefb94ebd1"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "DHULE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a83ff8ae1fefb94f245"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SEHORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a8cff8ae1fefb94f355"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "AGAR MALWA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915a8cff8ae1fefb94f360"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SHAJAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915aa1ff8ae1fefb94f599"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "ASHOKNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915aaaff8ae1fefb94f685"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "GUNA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ab2ff8ae1fefb94f768"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SHIVPURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ab6ff8ae1fefb94f7df"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "DATIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915abeff8ae1fefb94f8e6"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "GWALIOR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915aceff8ae1fefb94fabc"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "BHIND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ae4ff8ae1fefb94fc2f"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "MORENA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ae9ff8ae1fefb94fcaf"
+  },
+  "stateId_db": {
+    "$oid": "69915752ff8ae1fefb94939c"
+  },
+  "districtName_db": "SHEOPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915af5ff8ae1fefb94fe09"
+  },
+  "stateId_db": {
+    "$oid": "69915af5ff8ae1fefb94fe06"
+  },
+  "districtName_db": "SOUTH GOA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915afaff8ae1fefb94fea4"
+  },
+  "stateId_db": {
+    "$oid": "69915af5ff8ae1fefb94fe06"
+  },
+  "districtName_db": "NORTH GOA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b20ff8ae1fefb9502cc"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "FAZILKA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b2cff8ae1fefb9502e0"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "MOGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b2dff8ae1fefb950306"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "FIROZEPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b36ff8ae1fefb9503d7"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "GURDASPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b3bff8ae1fefb95047b"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "PATHANKOT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b42ff8ae1fefb950543"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "HOSHIARPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b4cff8ae1fefb95066e"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "Shahid Bhagat Singh Nagar",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b55ff8ae1fefb950787"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "JALANDHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b64ff8ae1fefb950942"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "KAPURTHALA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b6eff8ae1fefb950a6f"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "AJMER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b79ff8ae1fefb950bb5"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "RAJSAMAND",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b82ff8ae1fefb950cbc"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BHILWARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b99ff8ae1fefb950f8c"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "CHITTORGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915b9aff8ae1fefb950fb2"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "PRATAPGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bafff8ae1fefb951224"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BANSWARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bbdff8ae1fefb9513bb"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "DUNGARPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bceff8ae1fefb9515be"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "JHALAWAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bdaff8ae1fefb951716"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "KOTA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bdbff8ae1fefb951733"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BARAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bf0ff8ae1fefb951999"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BUNDI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bfbff8ae1fefb951abb"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "TONK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915bfdff8ae1fefb951b07"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "BALANGIR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c00ff8ae1fefb951b51"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "SONEPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c0cff8ae1fefb951cc4"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "ANUGUL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c14ff8ae1fefb951db9"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "DHENKANAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c29ff8ae1fefb952036"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "KENDUJHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c33ff8ae1fefb952158"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "JAJAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c3eff8ae1fefb9522b9"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "BARGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c4bff8ae1fefb952421"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "SAMBALPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c4bff8ae1fefb952435"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "JHARSUGUDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c4fff8ae1fefb9524a3"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "SUNDARGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c53ff8ae1fefb95251a"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "DEOGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c74ff8ae1fefb9528f1"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "GANJAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c75ff8ae1fefb952905"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "CUTTACK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915c9aff8ae1fefb952d6a"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "GAJAPATI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ca6ff8ae1fefb952ecb"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "KALAHANDI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ca8ff8ae1fefb952f03"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "NUAPADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cc4ff8ae1fefb95324a"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "MALKANGIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cc5ff8ae1fefb953267"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "NABARANGPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cc7ff8ae1fefb95329f"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "KORAPUT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ccfff8ae1fefb9533a6"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "TUENSANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cd3ff8ae1fefb953426"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "Noklak",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cdfff8ae1fefb953580"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "West Tripura",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ce0ff8ae1fefb9535af"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "Sepahijala",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ce7ff8ae1fefb953680"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "Gomati",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ce9ff8ae1fefb9536af"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "South Tripura",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cf2ff8ae1fefb9537c1"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "WEST SIANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cf3ff8ae1fefb9537d5"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "SIANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cf7ff8ae1fefb953855"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "DIBANG VALLEY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cfaff8ae1fefb9538ba"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "PAPUM PARE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cfbff8ae1fefb9538d7"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "LEPARADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cfcff8ae1fefb9538eb"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "WEST KAMENG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cfdff8ae1fefb953908"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "CHANGLANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915cfeff8ae1fefb953937"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "UPPER SUBANSIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d0aff8ae1fefb953a7d"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "TIRAP",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d0bff8ae1fefb953a9a"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "ANJAW",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d0cff8ae1fefb953ad2"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "EAST SIANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d0dff8ae1fefb953ae6"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "TAWANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d0fff8ae1fefb953b15"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "LOWER SIANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d11ff8ae1fefb953b5f"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "LONGDING",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d14ff8ae1fefb953bb2"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "SHI YOMI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d16ff8ae1fefb953bfc"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "NAMSAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d18ff8ae1fefb953c19"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "KURUNG KUMEY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d24ff8ae1fefb953d4d"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "LOWER SUBANSIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d24ff8ae1fefb953d58"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "LOWER DIBANG VALLEY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d27ff8ae1fefb953da2"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "PAKKE KESSANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d28ff8ae1fefb953dd1"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "EAST KAMENG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d32ff8ae1fefb953ecf"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "LOHIT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d34ff8ae1fefb953f10"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "UPPER SIANG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d3cff8ae1fefb953fd8"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "Dhalai",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d3cff8ae1fefb953ff5"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "Unakoti",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d3eff8ae1fefb95402d"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "North Tripura",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d40ff8ae1fefb954065"
+  },
+  "stateId_db": {
+    "$oid": "69915cdfff8ae1fefb95357d"
+  },
+  "districtName_db": "Khowai",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d50ff8ae1fefb954244"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "EAST KHASI HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d51ff8ae1fefb954258"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "SOUTH WEST KHASI HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d54ff8ae1fefb9542ab"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "WEST JAINTIA HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d57ff8ae1fefb954307"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "EAST JAINTIA HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d5bff8ae1fefb95437e"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "WEST KHASI HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d6fff8ae1fefb9545db"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "SOUTH WEST GARO HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d70ff8ae1fefb954601"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "SOUTH GARO HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d74ff8ae1fefb954681"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "WEST GARO HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d7bff8ae1fefb954752"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "NORTH GARO HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d7eff8ae1fefb954793"
+  },
+  "stateId_db": {
+    "$oid": "6990bcf8101606d0abb96830"
+  },
+  "districtName_db": "EAST GARO HILLS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d86ff8ae1fefb95489a"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "BHADRAK",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d87ff8ae1fefb9548a5"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "BALESHWAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915d92ff8ae1fefb9549e2"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BARMER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915db0ff8ae1fefb954d56"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BIKANER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915dc3ff8ae1fefb954f6b"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "CHURU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915dd8ff8ae1fefb9551bf"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "JHUNJHUNU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915decff8ae1fefb95541c"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "JAISALMER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915dfdff8ae1fefb9555fb"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "JODHPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e18ff8ae1fefb95591e"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "NAGAUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e31ff8ae1fefb955bf9"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "PALI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e46ff8ae1fefb955e7a"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "SIROHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e48ff8ae1fefb955ea9"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "SIKAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e60ff8ae1fefb95616c"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "JALORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e6bff8ae1fefb9562b4"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "VELLORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e6bff8ae1fefb9562d1"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "COIMBATORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e70ff8ae1fefb95635a"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "DHARMAPURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e71ff8ae1fefb956380"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "KRISHNAGIRI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e80ff8ae1fefb956529"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "ERODE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e87ff8ae1fefb9565f1"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "TIRUPPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915e88ff8ae1fefb956620"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "NAMAKKAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ea9ff8ae1fefb9569e3"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "SALEM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915eb4ff8ae1fefb956b17"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "THE NILGIRIS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ee1ff8ae1fefb957044"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "Tirupathur",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915ee8ff8ae1fefb95710c"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "TIRUVANNAMALAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f03ff8ae1fefb957434"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "DINDIGUL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f19ff8ae1fefb9576be"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "KANNIYAKUMARI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f26ff8ae1fefb957831"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "MAYURBHANJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f44ff8ae1fefb957bbc"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "PURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f45ff8ae1fefb957bc7"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "KHORDHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f5bff8ae1fefb957e6c"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "KENDRAPARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915f7eff8ae1fefb958289"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "JAGATSINGHAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69915fc8ff8ae1fefb958b02"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "NAYAGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916000ff8ae1fefb959173"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "RAYAGADA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916013ff8ae1fefb959388"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "BOUDH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916013ff8ae1fefb95939c"
+  },
+  "stateId_db": {
+    "$oid": "69915bfdff8ae1fefb951b04"
+  },
+  "districtName_db": "KANDHAMAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991602dff8ae1fefb959653"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "S.A.S Nagar",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991602fff8ae1fefb95968d"
+  },
+  "stateId_db": {
+    "$oid": "6991602fff8ae1fefb95968a"
+  },
+  "districtName_db": "CHANDIGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916031ff8ae1fefb9596bc"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "RUPNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916039ff8ae1fefb959796"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "LUDHIANA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916049ff8ae1fefb959975"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "PATIALA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916050ff8ae1fefb959a4f"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "FATEHGARH SAHIB",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916059ff8ae1fefb959b32"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "MALERKOTLA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916059ff8ae1fefb959b46"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "SANGRUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991605aff8ae1fefb959b5a"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "BARNALA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991606aff8ae1fefb959cfa"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "AMRITSAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991607bff8ae1fefb959eb5"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "Tarn Taran",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916085ff8ae1fefb959fc5"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "BATHINDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916087ff8ae1fefb959ff4"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "MANSA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916095ff8ae1fefb95a167"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "SRI MUKTSAR SAHIB",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916096ff8ae1fefb95a196"
+  },
+  "stateId_db": {
+    "$oid": "69915b20ff8ae1fefb9502c9"
+  },
+  "districtName_db": "FARIDKOT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699160c2ff8ae1fefb95a684"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "UDAIPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699160e1ff8ae1fefb95aa2e"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "ALWAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699160fbff8ae1fefb95ad2d"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "BHARATPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991610bff8ae1fefb95aedd"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "DHOLPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991611bff8ae1fefb95b0bc"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "JAIPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991611dff8ae1fefb95b0eb"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "DAUSA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916149ff8ae1fefb95b5b1"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "SAWAI MADHOPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991614aff8ae1fefb95b5d7"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "KARAULI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991617dff8ae1fefb95bba6"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "HANUMANGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916190ff8ae1fefb95bddf"
+  },
+  "stateId_db": {
+    "$oid": "69915b6eff8ae1fefb950a6c"
+  },
+  "districtName_db": "GANGANAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161a6ff8ae1fefb95c045"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "Ranipet",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161a9ff8ae1fefb95c0b3"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "VILLUPURAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161b2ff8ae1fefb95c196"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "CHENGALPATTU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161b5ff8ae1fefb95c1e9"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "KANCHIPURAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161c5ff8ae1fefb95c39b"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "THIRUVALLUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161d3ff8ae1fefb95c532"
+  },
+  "stateId_db": {
+    "$oid": "6991574eff8ae1fefb949335"
+  },
+  "districtName_db": "PONDICHERRY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699161d8ff8ae1fefb95c5c4"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "CUDDALORE",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916216ff8ae1fefb95cbf4"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "RAE BARELI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916219ff8ae1fefb95cc50"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "Amethi",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916227ff8ae1fefb95cdcc"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SITAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916240ff8ae1fefb95d066"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SULTANPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916260ff8ae1fefb95d3dc"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "ALMORA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916262ff8ae1fefb95d40b"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "BAGESHWAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991626fff8ae1fefb95d587"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "PITHORAGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991627eff8ae1fefb95d70c"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "CHAMOLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991627fff8ae1fefb95d729"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "RUDRA PRAYAG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916291ff8ae1fefb95d911"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "DEHRADUN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916296ff8ae1fefb95d9a3"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "TEHRI GARHWAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162a1ff8ae1fefb95dae9"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "HARIDWAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162a5ff8ae1fefb95db60"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "NAINITAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162a6ff8ae1fefb95db8f"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "UDAM SINGH NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162b2ff8ae1fefb95dcd5"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "PAURI GARHWAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162ccff8ae1fefb95dfa7"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "CHAMPAWAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162e0ff8ae1fefb95e1bc"
+  },
+  "stateId_db": {
+    "$oid": "69916260ff8ae1fefb95d3d9"
+  },
+  "districtName_db": "UTTAR KASHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162f5ff8ae1fefb95e409"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "24 PARAGANAS SOUTH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699162f5ff8ae1fefb95e41d"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "24 PARAGANAS NORTH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916312ff8ae1fefb95e749"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "BIRBHUM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916313ff8ae1fefb95e754"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "MURSHIDABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916325ff8ae1fefb95e969"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "PURBA BARDHAMAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991632fff8ae1fefb95ea8b"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "KOLKATA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916349ff8ae1fefb95ed93"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "MALDAH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916354ff8ae1fefb95eeb5"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "NADIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991639aff8ae1fefb95f661"
+  },
+  "stateId_db": {
+    "$oid": "6991639aff8ae1fefb95f65e"
+  },
+  "districtName_db": "SOUTH ANDAMANS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991639aff8ae1fefb95f66c"
+  },
+  "stateId_db": {
+    "$oid": "6991639aff8ae1fefb95f65e"
+  },
+  "districtName_db": "NICOBARS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991639bff8ae1fefb95f689"
+  },
+  "stateId_db": {
+    "$oid": "6991639aff8ae1fefb95f65e"
+  },
+  "districtName_db": "NORTH AND MIDDLE ANDAMAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991639eff8ae1fefb95f6d3"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "Alipurduar",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991639fff8ae1fefb95f702"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "COOCHBEHAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163b0ff8ae1fefb95f8f3"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "KALIMPONG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163b1ff8ae1fefb95f907"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "DARJEELING",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163b7ff8ae1fefb95f9b4"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "JALPAIGURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163d2ff8ae1fefb95fcce"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "PRATAPGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163dfff8ae1fefb95fdde"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BALLIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163e1ff8ae1fefb95fe1f"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "AZAMGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163e4ff8ae1fefb95fe57"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "FATEHPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163e7ff8ae1fefb95fe8f"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "CHANDAULI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163edff8ae1fefb95fefd"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "VARANASI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163f0ff8ae1fefb95ff59"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SIDDHARTH NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699163f9ff8ae1fefb96002a"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BHADOHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916404ff8ae1fefb960143"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BAREILLY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916416ff8ae1fefb9602ec"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "PILIBHIT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916420ff8ae1fefb9603fc"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BIJNOR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991642bff8ae1fefb960530"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "ALIGARH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916433ff8ae1fefb96060a"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BUDAUN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916436ff8ae1fefb96065d"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SAMBHAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916446ff8ae1fefb9607e2"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "HARDOI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916458ff8ae1fefb9609ca"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "KHERI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916470ff8ae1fefb960c6f"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BAGHPAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916475ff8ae1fefb960cef"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MEERUT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916475ff8ae1fefb960d03"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SAHARANPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916487ff8ae1fefb960eb5"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "HAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916489ff8ae1fefb960ee4"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "AMROHA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991648cff8ae1fefb960f40"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MORADABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991649cff8ae1fefb9610fb"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "RAMPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699164a5ff8ae1fefb9611f9"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MUZAFFARNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699164a7ff8ae1fefb96121f"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SHAMLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699164c2ff8ae1fefb9614fa"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SHAHJAHANPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699164e9ff8ae1fefb96193d"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MAU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699164f1ff8ae1fefb961a20"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BAHRAICH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699164f2ff8ae1fefb961a3d"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SHRAVASTI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916525ff8ae1fefb961f32"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SANT KABEER NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991652eff8ae1fefb96201e"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BASTI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991654aff8ae1fefb9622f7"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "DEORIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991655cff8ae1fefb9624c4"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "KUSHI NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991656bff8ae1fefb96266d"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BALRAMPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991656dff8ae1fefb9626a5"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "GONDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916590ff8ae1fefb962a32"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "GORAKHPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165a2ff8ae1fefb962c2c"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MAHARAJGANJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165baff8ae1fefb962eb8"
+  },
+  "stateId_db": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "districtName_db": "NORTH DISTRICT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165baff8ae1fefb962ec3"
+  },
+  "stateId_db": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "districtName_db": "EAST DISTRICT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165baff8ae1fefb962ece"
+  },
+  "stateId_db": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "districtName_db": "WEST DISTRICT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165bdff8ae1fefb962f06"
+  },
+  "stateId_db": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "districtName_db": "SOUTH DISTRICT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165c2ff8ae1fefb962f8f"
+  },
+  "stateId_db": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "districtName_db": "Pakyong",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165c8ff8ae1fefb963045"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "DINAJPUR DAKSHIN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165c9ff8ae1fefb963059"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "DINAJPUR UTTAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165dfff8ae1fefb9632ad"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "PASCHIM BARDHAMAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699165dfff8ae1fefb9632b8"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "BANKURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916622ff8ae1fefb9639f8"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "MEDINIPUR EAST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916626ff8ae1fefb963a6f"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "MEDINIPUR WEST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916640ff8ae1fefb963d26"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "HOOGHLY",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916659ff8ae1fefb96400a"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "HOWRAH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991666cff8ae1fefb96420d"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "Jhargram",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991668bff8ae1fefb964578"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BANDA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916695ff8ae1fefb964688"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "CHITRAKOOT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991669fff8ae1fefb9647bc"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "HAMIRPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166a1ff8ae1fefb9647f4"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MAHOBA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166adff8ae1fefb964928"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "FARRUKHABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166aeff8ae1fefb96493c"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "KANNAUJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166cbff8ae1fefb964c68"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "KANPUR NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166ccff8ae1fefb964c7c"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "KANPUR DEHAT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166d8ff8ae1fefb964dcb"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "UNNAO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699166edff8ae1fefb965016"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BARABANKI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916700ff8ae1fefb96522b"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "AMBEDKAR NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916714ff8ae1fefb96541c"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "AYODHYA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916729ff8ae1fefb965643"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "FIROZABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991672cff8ae1fefb96568d"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "GAUTAM BUDDHA NAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991672cff8ae1fefb965698"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "GHAZIABAD",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991673cff8ae1fefb965853"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "LUCKNOW",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991674eff8ae1fefb965a56"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "SIVAGANGA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916752ff8ae1fefb965ad6"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "TUTICORIN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916753ff8ae1fefb965aea"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "VIRUDHUNAGAR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916758ff8ae1fefb965b85"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "TENKASI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991675cff8ae1fefb965bea"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "TIRUNELVELI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916766ff8ae1fefb965cfa"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "MADURAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916773ff8ae1fefb965e76"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "RAMANATHAPURAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916791ff8ae1fefb96615a"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "THENI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167cfff8ae1fefb966860"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "KARUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167d8ff8ae1fefb966967"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "PUDUKKOTTAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167daff8ae1fefb9669a8"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "TIRUCHIRAPPALLI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167e3ff8ae1fefb966a94"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "THANJAVUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167e3ff8ae1fefb966ab1"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "THIRUVARUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167e8ff8ae1fefb966b31"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "MAYILADUTHURAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167f9ff8ae1fefb966d22"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "NAGAPATTINAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699167faff8ae1fefb966d51"
+  },
+  "stateId_db": {
+    "$oid": "6991574eff8ae1fefb949335"
+  },
+  "districtName_db": "KARAIKAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916809ff8ae1fefb966ecd"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "AURAIYA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991680fff8ae1fefb966f68"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "ETAWAH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991681aff8ae1fefb967093"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "JHANSI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991682aff8ae1fefb967218"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "LALITPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916832ff8ae1fefb9672fb"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "JALAUN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916847ff8ae1fefb96754d"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MAINPURI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916858ff8ae1fefb9676f6"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MATHURA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991685aff8ae1fefb96771c"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "HATHRAS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916867ff8ae1fefb967898"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "PRAYAGRAJ",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916868ff8ae1fefb9678b5"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "KAUSHAMBI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991687eff8ae1fefb967ad3"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "JAUNPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916883ff8ae1fefb967b53"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "GHAZIPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699168afff8ae1fefb96801b"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "MIRZAPUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699168b0ff8ae1fefb968026"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "SONBHADRA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699168ecff8ae1fefb96866a"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "PERAMBALUR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916911ff8ae1fefb968a3f"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "Ariyalur",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916923ff8ae1fefb968c27"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "KALLAKURICHI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916939ff8ae1fefb968e7b"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "AGRA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916954ff8ae1fefb969139"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "ETAH",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916968ff8ae1fefb96933a"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "BULANDSHAHR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916984ff8ae1fefb96961e"
+  },
+  "stateId_db": {
+    "$oid": "69916216ff8ae1fefb95cbf1"
+  },
+  "districtName_db": "Kasganj",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916a27ff8ae1fefb96a7a9"
+  },
+  "stateId_db": {
+    "$oid": "69916a27ff8ae1fefb96a7a6"
+  },
+  "districtName_db": "LAKSHADWEEP DISTRICT",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916ad4ff8ae1fefb96b8bd"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "MUMBAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916ad4ff8ae1fefb96b8d1"
+  },
+  "stateId_db": {
+    "$oid": "69915440ff8ae1fefb943be6"
+  },
+  "districtName_db": "MUMBAI SUBURBAN",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916b5bff8ae1fefb96c6fa"
+  },
+  "stateId_db": {
+    "$oid": "699156b6ff8ae1fefb948233"
+  },
+  "districtName_db": "LONGLENG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916b9dff8ae1fefb96cd2c"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "SHAHDARA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916b9fff8ae1fefb96cd64"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "EAST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916ba1ff8ae1fefb96cd93"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "CENTRAL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916bacff8ae1fefb96cebe"
+  },
+  "stateId_db": {
+    "$oid": "699152f2ff8ae1fefb94160a"
+  },
+  "districtName_db": "South East",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916bdaff8ae1fefb96d39a"
+  },
+  "stateId_db": {
+    "$oid": "6991529cff8ae1fefb940c0b"
+  },
+  "districtName_db": "DIU",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916d32ff8ae1fefb96f7b7"
+  },
+  "stateId_db": {
+    "$oid": "69915e6aff8ae1fefb9562b1"
+  },
+  "districtName_db": "CHENNAI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69916fedff8ae1fefb974141"
+  },
+  "stateId_db": {
+    "$oid": "699162f4ff8ae1fefb95e406"
+  },
+  "districtName_db": "PURULIA",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699345aeabcb550a7e838c6f"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "KRA DAADI",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69935c51fc59957039b50d9d"
+  },
+  "stateId_db": {
+    "$oid": "699165b9ff8ae1fefb962eb5"
+  },
+  "districtName_db": "Soreng",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6993f4b3609b3d854d1d8586"
+  },
+  "stateId_db": {
+    "$oid": "6991574eff8ae1fefb949335"
+  },
+  "districtName_db": "YANAM",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69944f33c898800ce0afbee4"
+  },
+  "stateId_db": {
+    "$oid": "69915cf2ff8ae1fefb9537be"
+  },
+  "districtName_db": "KAMLE",
+  "__v": 0
+}]
